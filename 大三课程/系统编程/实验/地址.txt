@@ -1,0 +1,7 @@
+ssh szu@${LAB_SSH_HOST} -p "${LAB_SSH_PORT}"
+
+[输入对应账户密码]
+
+su hezefeng2022150221
+
+[输入对应账户密码]
