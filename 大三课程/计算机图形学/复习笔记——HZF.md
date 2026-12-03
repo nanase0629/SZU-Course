@@ -64,9 +64,7 @@ P=\alpha_1P_1+\alpha_2P_2+...+\alpha_nP_n
 
 - 线性无关：每一个向量都不能表示为其它向量的线性组合
 
-    ```math
-    a_1v_1+a_2v_2+…+ a_nv_n=0
-    ```
+    $`a_1v_1+a_2v_2+…+ a_nv_n=0`$
 
     当且仅当$`a_1=a_2=...=a_n=0`$
 
@@ -198,10 +196,7 @@ M=\begin{bmatrix}\gamma_{11}&\gamma_{12}&\gamma_{13}&0 \\ \gamma_{21}&\gamma_{22
 
     - 定义为只有12个自由度的**线性变换**
 
-    ```math
-    C=\begin{bmatrix}\alpha_{11}&\alpha_{12}&\alpha_{13}&\alpha_{14} \\\alpha_{21}&\alpha_{22}&\alpha_{23}&\alpha_{24}\\ \alpha_{31}&\alpha_{32}&\alpha_{33}&\alpha_{34}\\
-    0&0&0&1 \end{bmatrix}
-    ```
+    $`C=\begin{bmatrix}\alpha_{11}&\alpha_{12}&\alpha_{13}&\alpha_{14} \\\alpha_{21}&\alpha_{22}&\alpha_{23}&\alpha_{24}\\ \alpha_{31}&\alpha_{32}&\alpha_{33}&\alpha_{34}\\ 0&0&0&1 \end{bmatrix}`$
 
 ### 平移（刚体变换）
 
@@ -389,27 +384,15 @@ M=R\cdot T=\begin{bmatrix}u_{x}&u_{y}&u_{z}&0\\v_{x}&v_{y}&v_{z}&0\\ n_{x}&n_{y}
 
 - 把中心移到原点，对应的变化为：
 
-    ```math
-    T(-\frac{left+right}{2},-\frac{bottom+top}{2},\frac{near+far}{2})
-    ```
+    $`T(-\frac{left+right}{2},-\frac{bottom+top}{2},\frac{near+far}{2})`$
 
 - 进行放缩从而使视见体的边长为2：
 
-    ```math
-    S(\frac{2}{right-left},\frac{2}{top-bottom},-\frac{2}{far-near})
-    ```
+    $`S(\frac{2}{right-left},\frac{2}{top-bottom},-\frac{2}{far-near})`$
 
 - 得到正交矩阵如下：
 
-    ```math
-    ST=\begin{bmatrix}\frac{2}{right-left}&0&0&-\frac{left+right}{right-left}
-    \\
-    0&\frac{2}{top-bottom}&0&-\frac{top+bottom}{top-bottom}
-    \\
-    0&0&-\frac{2}{far-near}&-\frac{far+near}{far-near}
-    \\
-    0&0&0&1 \end{bmatrix}
-    ```
+    $`ST=\begin{bmatrix}\frac{2}{right-left}&0&0&-\frac{left+right}{right-left} \\ 0&\frac{2}{top-bottom}&0&-\frac{top+bottom}{top-bottom} \\ 0&0&-\frac{2}{far-near}&-\frac{far+near}{far-near} \\ 0&0&0&1 \end{bmatrix}`$
 
 ## 透视投影
 
@@ -439,27 +422,11 @@ y_p= \frac{y}{z/d}
 
 - 构建一个矩阵，在齐次坐标的第四个维度存储深度信息，具体计算如下:
 
-    ```math
-    p=Mq=\begin{bmatrix}1&0&0&0 \\0&1&0&0\\ 0&0&1&0\\
-    0&0&\frac{1}{d}&0 \end{bmatrix}\cdot
-    \begin{bmatrix}
-    x\\y\\z\\1
-    \end{bmatrix}=
-    \begin{bmatrix}
-    x\\y\\z\\\frac{z}{d}
-    \end{bmatrix}
-    ```
+    $`p=Mq=\begin{bmatrix}1&0&0&0 \\0&1&0&0\\ 0&0&1&0\\ 0&0&\frac{1}{d}&0 \end{bmatrix}\cdot \begin{bmatrix} x\\y\\z\\1 \end{bmatrix}= \begin{bmatrix} x\\y\\z\\\frac{z}{d} \end{bmatrix}`$
 
 - 当齐次坐标的第四个维度w不等于1时，需要将齐次坐标除以w，这就是透视除法
 
-    ```math
-    p=\begin{bmatrix}
-    x\\y\\z\\\frac{z}{d}
-    \end{bmatrix}→p'=
-    \begin{bmatrix}
-    \frac{x}{z/d}\\\frac{y}{z/d}\\d\\1
-    \end{bmatrix}
-    ```
+    $`p=\begin{bmatrix} x\\y\\z\\\frac{z}{d} \end{bmatrix}→p'= \begin{bmatrix} \frac{x}{z/d}\\\frac{y}{z/d}\\d\\1 \end{bmatrix}`$
 
 透视矩阵的构造有点复杂，此处不细讲过程，具体可参考PPT或课本
 
@@ -467,34 +434,15 @@ y_p= \frac{y}{z/d}
 
 - 棱台视见体（不要求棱台是对称的，通过错切变换可以将任意棱台变成对称的）（视见体函数Frustum）
 
-    ```math
-    \begin{bmatrix}\frac{2*near}{right-left}&0&\frac{right+left}{right-left}&0
-    \\
-    0&\frac{2*near}{top-bottom}&0&\frac{top+bottom}{top-bottom}
-    \\
-    0&0&-\frac{far+near}{far-near}&-\frac{2*far*near}{far-near}
-    \\
-    0&0&-1&0 \end{bmatrix}
-    ```
+    $`\begin{bmatrix}\frac{2*near}{right-left}&0&\frac{right+left}{right-left}&0 \\ 0&\frac{2*near}{top-bottom}&0&\frac{top+bottom}{top-bottom} \\ 0&0&-\frac{far+near}{far-near}&-\frac{2*far*near}{far-near} \\ 0&0&-1&0 \end{bmatrix}`$
 
 - 视域视见体（透视函数Perspective）
 
-    ```math
-    \begin{bmatrix}\frac{near}{right}&0&0&0
-    \\
-    0&\frac{near}{top}&0&0\\
-    0&0&-\frac{far+near}{far-near}&-\frac{2*far*near}{far-near}
-    \\
-    0&0&-1&0\end{bmatrix}
-    ```
+    $`\begin{bmatrix}\frac{near}{right}&0&0&0 \\ 0&\frac{near}{top}&0&0\\ 0&0&-\frac{far+near}{far-near}&-\frac{2*far*near}{far-near} \\ 0&0&-1&0\end{bmatrix}`$
 
-    ```math
-    top=near*tan(\frac{fov}{2})
-    ```
+    $`top=near*tan(\frac{fov}{2})`$
 
-    ```math
-    right=top*aspect
-    ```
+    $`right=top*aspect`$
 
 ## 隐藏面消除
 
@@ -532,9 +480,7 @@ y_p= \frac{y}{z/d}
 
 - 在点$`p`$接收的光亮度反比于光源$`p_0`$与点$`p`$的距离的平方
 
-    ```math
-    i(p,p_0)=\frac{1}{|p-p_0|^2}I(p_0)
-    ```
+    $`i(p,p_0)=\frac{1}{|p-p_0|^2}I(p_0)`$
 
 ## Phong反射模型
 

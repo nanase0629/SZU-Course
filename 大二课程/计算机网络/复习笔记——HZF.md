@@ -127,9 +127,7 @@
 
     4. 序号有n比特位，发送窗口大小
 
-    ```math
-    2^{n}-1
-    ```
+    $`2^{n}-1`$
 
 1. 选择重传
 
@@ -139,9 +137,7 @@
 
     4. 序号有n比特位，发送窗口大小
 
-    ```math
-    2^{n-1}
-    ```
+    $`2^{n-1}`$
 
 #### 报文段结构
 
@@ -162,23 +158,17 @@
 
     - 参数典型取值a=1/8
 
-    ```math
-    RTT估计=(1-\alpha)*RTT估计+\alpha*RTT样本
-    ```
+    $`RTT估计=(1-\alpha)*RTT估计+\alpha*RTT样本`$
 
     RTT偏差
 
     - 参数典型取值𝛽=0.25
 
-    ```math
-    RTT偏差=(1-\beta)*RTT偏差+\beta*|RTT样本-RTT估计|
-    ```
+    $`RTT偏差=(1-\beta)*RTT偏差+\beta*|RTT样本-RTT估计|`$
 
     超时间隔
 
-    ```math
-    超时间隔=RTT估计+4RTT偏差
-    ```
+    $`超时间隔=RTT估计+4RTT偏差`$
 
 #### 拥塞控制
 
@@ -529,9 +519,7 @@
 
     - t_trans = 最大长度帧的传输时间
 
-    ```math
-    efficiency=\frac{1}{1+5t_{prop}/t_{trans}}
-    ```
+    $`efficiency=\frac{1}{1+5t_{prop}/t_{trans}}`$
 
 - **传播时延 <= 传输时延 / 2**
 
