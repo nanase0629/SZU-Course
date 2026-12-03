@@ -121,24 +121,24 @@ V(mutex);
 
 设有某多道程序设计系统，可供用户使用的主存空间为**100KB**。若系统采用不可移动的可变分区管理方案管理主存中的用户空间，且主存空间分配采用**最先适应分配**算法，作业调度采用**响应比高者优先算法**，进程调度采用**先来先服务**算法。若有有五个作业J1，J2，J3，J4，J5进入输入井的时间、计算时间和内存要求如下表所示，请写出各作业执行的顺序、计算响应比、计算作业的周转时间和平均周转时间。（要求写出分析计算过程）
 
-![](OS%E8%AE%B2%E8%AF%BE/image.png)
+<a href="OS%E8%AE%B2%E8%AF%BE/image.png"><img src="OS%E8%AE%B2%E8%AF%BE/image.png" width="620" alt=""></a>
 
 
 ### 答案
 
-![image.png](OS%E8%AE%B2%E8%AF%BE/image%201.png)
+<a href="OS%E8%AE%B2%E8%AF%BE/image%201.png"><img src="OS%E8%AE%B2%E8%AF%BE/image%201.png" width="494" alt="image.png"></a>
 
-![a92a8c6465effaccf55d2ef9b0ead280.jpg](OS%E8%AE%B2%E8%AF%BE/a92a8c6465effaccf55d2ef9b0ead280.jpg)
+<a href="OS%E8%AE%B2%E8%AF%BE/a92a8c6465effaccf55d2ef9b0ead280.jpg"><img src="OS%E8%AE%B2%E8%AF%BE/a92a8c6465effaccf55d2ef9b0ead280.jpg" width="235" alt="a92a8c6465effaccf55d2ef9b0ead280.jpg"></a>
 
-![image.png](OS%E8%AE%B2%E8%AF%BE/image%202.png)
+<a href="OS%E8%AE%B2%E8%AF%BE/image%202.png"><img src="OS%E8%AE%B2%E8%AF%BE/image%202.png" width="533" alt="image.png"></a>
 
 ## 银行家算法
 
-![image.png](OS%E8%AE%B2%E8%AF%BE/image%203.png)
+<a href="OS%E8%AE%B2%E8%AF%BE/image%203.png"><img src="OS%E8%AE%B2%E8%AF%BE/image%203.png" width="620" alt="image.png"></a>
 
 ### 答案
 
-![image.png](OS%E8%AE%B2%E8%AF%BE/image%204.png)
+<a href="OS%E8%AE%B2%E8%AF%BE/image%204.png"><img src="OS%E8%AE%B2%E8%AF%BE/image%204.png" width="448" alt="image.png"></a>
 
 ## 页面置换
 
@@ -156,13 +156,13 @@ LRU
 
 缺页15次
 
-![image.png](OS%E8%AE%B2%E8%AF%BE/image%205.png)
+<a href="OS%E8%AE%B2%E8%AF%BE/image%205.png"><img src="OS%E8%AE%B2%E8%AF%BE/image%205.png" width="620" alt="image.png"></a>
 
 FIFO
 
 缺页16次
 
-![image.png](OS%E8%AE%B2%E8%AF%BE/image%206.png)
+<a href="OS%E8%AE%B2%E8%AF%BE/image%206.png"><img src="OS%E8%AE%B2%E8%AF%BE/image%206.png" width="620" alt="image.png"></a>
 
 ## 磁盘调度
 
@@ -197,10 +197,10 @@ SCAN 按照移动方向扫描，直到遇到无更高请求，再反向扫描。
 
 ## 成组链接法
 
-       某系统采用成组链接法管理磁盘空闲空间。假定空闲盘块号栈长度为5，每4个空闲盘块为一组。在某一时刻，空闲盘块号栈的内容从S.free开始依次为3、91、81、45，第91块中的管理信息为4，21，35，77，68。问：
+   某系统采用成组链接法管理磁盘空闲空间。假定空闲盘块号栈长度为5，每4个空闲盘块为一组。在某一时刻，空闲盘块号栈的内容从S.free开始依次为3、91、81、45，第91块中的管理信息为4，21，35，77，68。问：
 
 1. 当前若分配5个空闲块，请按分配顺序写出被分配的块号，另外从S.free开始，请写出空闲盘块号栈的内容。
 
 2. 在上次分配后，依次回收三个块：189，55，62，从S.free开始，请写出全部回收后空闲盘块号栈的内容。在回收过程中，若有盘块的内容发生变化，请指出块号并说明变化的内容。
 
-![image.png](OS%E8%AE%B2%E8%AF%BE/image%207.png)
+<a href="OS%E8%AE%B2%E8%AF%BE/image%207.png"><img src="OS%E8%AE%B2%E8%AF%BE/image%207.png" width="620" alt="image.png"></a>

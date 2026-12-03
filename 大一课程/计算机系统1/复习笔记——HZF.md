@@ -12,11 +12,11 @@
 
     - 无符号整数
 
-      - ` k个bit数据范围：0--2^{k}-1 `
+      - $`k`$个$`bit`$数据范围：$`0--2^{k}-1`$
 
     - 有符号整数
 
-      - ` kbit数据范围：-2^{k-1}--2^{k-1}-1 `
+      - $`kbit`$数据范围：$`-2^{k-1}--2^{k-1}-1`$
 
   - 补码
 
@@ -34,23 +34,23 @@
 
       - 左移
 
-        - 高位丢弃，低位补0
+      - 高位丢弃，低位补0
 
       - 右移
 
-        - 补0
+      - 补0
 
     - 负数
 
       - 左移
 
-        - 原码，补码补0，反码补1
+      - 原码，补码补0，反码补1
 
       - 右移
 
-        - 原码补0，反码、补码补1
+      - 原码补0，反码、补码补1
 
-          - ![导图插图](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image-001.jpg)
+      - <a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image-001.jpg"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image-001.jpg" width="620" alt="导图插图"></a>
 
 ## 第三章
 
@@ -58,21 +58,21 @@
 
   - 译码器
 
-    - ` n个输入，2^{n}输出 `
+    - $`n`$个输入，$`2^{n}`$输出
 
-      - ![导图插图](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image-002.png)
+      - <a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image-002.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image-002.png" width="620" alt="导图插图"></a>
 
   - 多路复用器
 
-    - ` 2^{n}个输入，1个输出，n个选择线 `
+    - $`2^{n}`$个输入，$`1`$个输出，$`n`$个选择线
 
-      - ![导图插图](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image-003.png)
+      - <a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image-003.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image-003.png" width="456" alt="导图插图"></a>
 
   - 全加器
 
-    - ![导图插图](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image-004.png)
+    - <a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image-004.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image-004.png" width="354" alt="导图插图"></a>
 
-    - ![导图插图](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image-005.png)
+    - <a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image-005.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image-005.png" width="590" alt="导图插图"></a>
 
 - 逻辑完备性
 
@@ -84,13 +84,13 @@
 
     - 不能同时设置R和S为0
 
-      - ![导图插图](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image-006.png)
+      - <a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image-006.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image-006.png" width="154" alt="导图插图"></a>
 
   - 门锁D锁存器
 
     - WE=1可写入，WE=0保持
 
-      - ![导图插图](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image-007.png)
+      - <a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image-007.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image-007.png" width="386" alt="导图插图"></a>
 
   - 寄存器
 
@@ -112,13 +112,13 @@
 
 - LC-3的数据通路
 
-  - ![导图插图](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image-008.png)
+  - <a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image-008.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image-008.png" width="316" alt="导图插图"></a>
 
 ## 第四章
 
 - 基本部件
 
-  - ![导图插图](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image-009.png)
+  - <a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image-009.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image-009.png" width="463" alt="导图插图"></a>
 
   - 控制单元
 
@@ -134,23 +134,23 @@
 
       - 2.译码
 
-        - 3.地址计算
+      - 3.地址计算
 
-          - 4.取操作数
+      - 4.取操作数
 
-            - 5.执行
+      - 5.执行
 
-              - 6.存放结果
+      - 6.存放结果
 
   - 指令周期的控制
 
-    - ![导图插图](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image-010.png)
+    - <a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image-010.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image-010.png" width="371" alt="导图插图"></a>
 
 ## 第五章
 
 - 指令集
 
-  - ![导图插图](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image-011.png)
+  - <a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image-011.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image-011.png" width="242" alt="导图插图"></a>
 
 - 指令周期
 
@@ -160,11 +160,11 @@
 
       - 3.EVALUATE ADDRESS
 
-        - 4.OPERAND FETCH
+      - 4.OPERAND FETCH
 
-          - 5.EXECUTE
+      - 5.EXECUTE
 
-            - 6.STORE RESULT
+      - 6.STORE RESULT
 
 ## 第八章
 
@@ -194,4 +194,4 @@
 
 ## 原始思维导图
 
-![原始思维导图](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/%E5%8E%9F%E5%A7%8B%E6%80%9D%E7%BB%B4%E5%AF%BC%E5%9B%BE.png)
+[查看原始思维导图（完整尺寸）](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/%E5%8E%9F%E5%A7%8B%E6%80%9D%E7%BB%B4%E5%AF%BC%E5%9B%BE.png)

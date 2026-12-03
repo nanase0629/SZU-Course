@@ -20,7 +20,7 @@
 
 - 多个运算器在控制器的控制下，各自对分配来的数据并行地完成同一条指令所规定的操作
 
-![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image.png)
+<a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image.png" width="620" alt="image.png"></a>
 
 ## 并行向量处理机PVP
 
@@ -32,7 +32,7 @@
 
 - 通常不使用高速缓存，配有大量的向量寄存器
 
-![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%201.png)
+<a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%201.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%201.png" width="277" alt="image.png"></a>
 
 ## 对称多处理机SMP
 
@@ -52,11 +52,11 @@
 
 
 
-![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%202.png)
+<a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%202.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%202.png" width="277" alt="image.png"></a>
 
 
 
-![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%203.png)
+<a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%203.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%203.png" width="429" alt="image.png"></a>
 
 ## 大规模并行处理机MPP
 
@@ -70,7 +70,7 @@
 
 - 个人理解：相当于很多台电脑（处理器，不是普通PC，专用的高性能处理器）通过一个专用的网线相连，每台电脑都有自己的存储（内存，不是硬盘），所以说物理上是分布的；这个局存的数据其他电脑无法访问只能通过消息传递（显式的发送，需要封装，比如添加数据报）
 
-![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%204.png)
+<a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%204.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%204.png" width="384" alt="image.png"></a>
 
 ## 分布共享存储处理机DSM
 
@@ -84,7 +84,7 @@
 
 - 个人理解：相当于MPP的一个升级，通过DIR目录可以知道各个局存的数据，可以通过共享存储的方式去读取（直接读地址，不需要封装），速度比消息传递快
 
-![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%205.png)
+<a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%205.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%205.png" width="359" alt="image.png"></a>
 
 ## 工作站机群COW
 
@@ -98,7 +98,7 @@
 
 - 个人理解：真正意义的独立计算机，Bridge上方就是CPU+内存，然后与LD（locak disk，硬盘）相连，通过网卡连接网络，相当于有一个控制的局域网来统一分配电脑计算任务（计算机安全导论：僵尸）
 
-![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%206.png)
+<a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%206.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%206.png" width="430" alt="image.png"></a>
 
 ## 结构总览
 
@@ -139,7 +139,7 @@
 
 - 个人理解：存储空间比如硬盘是在一个外部的空间，处理器都需要通过总线或其他连接方式去访问，理论上的访问时间都是一致的
 
-![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%207.png)
+<a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%207.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%207.png" width="617" alt="image.png"></a>
 
 ## 非均匀存储访问NUMA
 
@@ -167,11 +167,11 @@
 
 
 
-![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%208.png)
+<a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%208.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%208.png" width="364" alt="image.png"></a>
 
 
 
-![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%209.png)
+<a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%209.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%209.png" width="386" alt="image.png"></a>
 
 ## 全高速缓存存储访问COMA
 
@@ -183,7 +183,7 @@
 
 - 使用COMA时，数据开始时可任意分配，因为在运行时他最终会被迁移到要用的地方（高速缓存一致性）
 
-![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2010.png)
+<a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2010.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2010.png" width="230" alt="image.png"></a>
 
 ## 高速缓存一致性非均匀存储访问CC-NUMA
 
@@ -199,7 +199,7 @@
 
     - 运行期间，高速缓存一致性硬件会自动将数据迁移到要用它的地方
 
-![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2011.png)
+<a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2011.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2011.png" width="587" alt="image.png"></a>
 
 ## 非远程存储访问NORMA
 
@@ -209,15 +209,15 @@
 
 - 在DSM中，NORMA就消失了（因为DSM通过Dir将局部内存变成全局，因此不可避免出现远程存储访问）
 
-![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2012.png)
+<a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2012.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2012.png" width="317" alt="image.png"></a>
 
 ## 总结存储访问
 
-![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2013.png)
+<a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2013.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2013.png" width="546" alt="image.png"></a>
 
 ## 高速缓存一致性
 
-![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2014.png)
+<a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2014.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2014.png" width="539" alt="image.png"></a>
 
 - 各个处理器的高速缓存（L1）中的数据副本保持一致
 
@@ -239,13 +239,13 @@
 
 每个缓存行状态用2bit进行存储
 
-![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2015.png)
+<a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2015.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2015.png" width="620" alt="image.png"></a>
 
 - 状态变化例题
 
-    ![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2016.png)
+    <a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2016.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2016.png" width="498" alt="image.png"></a>
 
-    ![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2017.png)
+    <a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2017.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2017.png" width="495" alt="image.png"></a>
 
 - 监听机制
 
@@ -255,11 +255,11 @@
 
 
 
-![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2018.png)
+<a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2018.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2018.png" width="589" alt="image.png"></a>
 
 
 
-![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2019.png)
+<a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2019.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2019.png" width="553" alt="image.png"></a>
 
 ## 基于目录的协议
 
@@ -269,7 +269,7 @@
 
 - M：内存 D：目录 C：Cache（缓存行） P：处理器
 
-![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2020.png)
+<a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2020.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2020.png" width="582" alt="image.png"></a>
 
 # 互连网络
 
@@ -325,11 +325,11 @@
 
     - 节点度为4
 
-    - 网络直径$2(\sqrt{N}-1) $
+    - 网络直径$`2(\sqrt{N}-1)`$
 
-    - 对剖宽度$\sqrt{N}$
+    - 对剖宽度$`\sqrt{N}`$
 
-    - 链路数$2(N-\sqrt{N})$
+    - 链路数$`2(N-\sqrt{N})`$
 
 #### Illiac网孔
 
@@ -337,9 +337,9 @@
 
     - 节点度为4
 
-    - 网络直径$\sqrt{N}-1$
+    - 网络直径$`\sqrt{N}-1`$
 
-    - 对剖宽度$2\sqrt{N}$
+    - 对剖宽度$`2\sqrt{N}`$
 
     - 链路数2N
 
@@ -349,15 +349,13 @@
 
     - 节点度为4
 
-    - 网络直径$2\lfloor\sqrt{N}/2\rfloor$
+    - 网络直径$`2\lfloor\sqrt{N}/2\rfloor`$
 
-    - 对剖宽度$2\sqrt{N}
-
-$
+    - 对剖宽度$`2\sqrt{N}`$
 
     - 链路数2N
 
-![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2021.png)
+<a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2021.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2021.png" width="620" alt="image.png"></a>
 
 ### 树
 
@@ -367,7 +365,7 @@ $
 
     - 节点度为3（非根、叶节点）
 
-    - 网络直径$2(\lceil \log_{}{N}\rceil-1)$（仅在满二叉树或左右子树高度一致的情况正确）
+    - 网络直径$`2(\lceil \log_{}{N}\rceil-1)`$（仅在满二叉树或左右子树高度一致的情况正确）
 
     - 对剖宽度为1
 
@@ -381,7 +379,7 @@ $
 
     - 网络直径2
 
-    - 对剖宽度$\lfloor N/2 \rfloor$
+    - 对剖宽度$`\lfloor N/2 \rfloor`$
 
     - 链路数N-1
 
@@ -389,19 +387,19 @@ $
 
 - 节点的通路自叶向根逐渐变宽
 
-    - (最大）节点度$2(\lceil \log_{}{N}\rceil-1)$
+    - (最大）节点度$`2(\lceil \log_{}{N}\rceil-1)`$
 
-    - 网络直径$2(\lceil \log_{}{N}\rceil-1)$
+    - 网络直径$`2(\lceil \log_{}{N}\rceil-1)`$
 
-    - 对剖宽度$\lceil \log_{}{N}\rceil-1$
+    - 对剖宽度$`\lceil \log_{}{N}\rceil-1`$
 
-![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2022.png)
+<a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2022.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2022.png" width="567" alt="image.png"></a>
 
 ### 超立方
 
 #### 立方
 
-- 一个n-立方由 $N=2^n$ 个顶点组成
+- 一个n-立方由 $`N=2^n`$ 个顶点组成
 
     - 节点度为n
 
@@ -411,7 +409,7 @@ $
 
     - 链路数nN/2
 
-![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2023.png)
+<a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2023.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2023.png" width="326" alt="image.png"></a>
 
 #### 立方环
 
@@ -419,13 +417,13 @@ $
 
     - 节点度n
 
-    - 网络直径$2n-1+\lfloor n/2 \rfloor$
+    - 网络直径$`2n-1+\lfloor n/2 \rfloor`$
 
-    - 对剖宽度$N/2n$
+    - 对剖宽度$`N/2n`$
 
     - 链路数3N/2
 
-![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2024.png)
+<a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2024.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2024.png" width="385" alt="image.png"></a>
 
 ### 嵌入
 
@@ -449,15 +447,15 @@ $
 
 
 
-![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2025.png)
+<a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2025.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2025.png" width="446" alt="image.png"></a>
 
 
 
-![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2026.png)
+<a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2026.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2026.png" width="612" alt="image.png"></a>
 
 ### 静态互联网络总结
 
-![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2027.png)
+<a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2027.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2027.png" width="620" alt="image.png"></a>
 
 ## 动态互连网络
 
@@ -468,27 +466,27 @@ $
 
 PPT里啥都没讲
 
-![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2028.png)
+<a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2028.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2028.png" width="549" alt="image.png"></a>
 
 ### 交叉开关
 
-![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2029.png)
+<a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2029.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2029.png" width="354" alt="image.png"></a>
 
 ### 多级互连网络
 
 - 由单级交叉开关级联起立形成
 
-![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2030.png)
+<a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2030.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2030.png" width="284" alt="image.png"></a>
 
 #### Ω网络
 
-![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2031.png)
+<a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2031.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2031.png" width="620" alt="image.png"></a>
 
-指向记忆：每一轮都是一样的，记第一轮，二进制值循环左移1位，例如：001(1)→010(2)，011(3)→110(6)（区别Batcher（根据双调序列画图判断）、蝶式FFT（输入间隔$2^{\log n - k}$））
+指向记忆：每一轮都是一样的，记第一轮，二进制值循环左移1位，例如：001(1)→010(2)，011(3)→110(6)（区别Batcher（根据双调序列画图判断）、蝶式FFT（输入间隔$`2^{\log n - k}`$））
 
 ### 动态互连网络总结
 
-![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2032.png)
+<a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2032.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2032.png" width="620" alt="image.png"></a>
 
 # 选路方法
 
@@ -498,15 +496,15 @@ PPT里啥都没讲
 
 - 总结：先x走完再走y
 
-![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2033.png)
+<a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2033.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2033.png" width="425" alt="image.png"></a>
 
 ## E-立方选路法
 
-![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2034.png)
+<a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2034.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2034.png" width="620" alt="image.png"></a>
 
 - 例题：
 
-    ![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2035.png)
+    <a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2035.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2035.png" width="620" alt="image.png"></a>
 
 # 开关技术
 
@@ -514,21 +512,21 @@ PPT里啥都没讲
 
 性能参数
 
-- 启动时间$t_s$
+- 启动时间$`t_s`$
 
     - 包括打包、执行选路算法和奖励通信界面的时间
 
-- 节点延迟时间$t_h$
+- 节点延迟时间$`t_h`$
 
     - 包头穿越网络中**两直接相连的处理器**所需时间
 
-- 字传输时间$t_w$
+- 字传输时间$`t_w`$
 
     - 传输每个字的时间，带宽的倒数
 
-- 链路长度$l$
+- 链路长度$`l`$
 
-- 信包长度$m$
+- 信包长度$`m`$
 
 ### 存储转发（SF）选路
 
@@ -536,19 +534,19 @@ PPT里啥都没讲
 
 - 总通信时间
 
-![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2036.png)
+<a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2036.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2036.png" width="620" alt="image.png"></a>
 
 ### 切通（CT）选路
 
 - 中间节点只备有很小的片缓冲器，一旦收到包头就传至下一节点
 
-![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2037.png)
+<a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2037.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2037.png" width="365" alt="image.png"></a>
 
-![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2038.png)
+<a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2038.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2038.png" width="291" alt="image.png"></a>
 
 ## 单一信包一到一传输
 
-![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2039.png)
+<a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2039.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2039.png" width="570" alt="image.png"></a>
 
 ## 一到多播送
 
@@ -558,10 +556,11 @@ PPT里啥都没讲
 
 约定环是双向的，且每个处理器一次只能发送一条信包
 
-$t_{one-to-all}(SF)=(t_s+mt_w)⌈𝑝/2⌉
-$
+```math
+t_{one-to-all}(SF)=(t_s+mt_w)⌈𝑝/2⌉
+```
 
-![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2040.png)
+<a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2040.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2040.png" width="408" alt="image.png"></a>
 
 #### 环绕网孔
 
@@ -571,18 +570,21 @@ $
 
 - 理解：和环基本一致，可以看成先是行内的环，然后同时进行列的各个环
 
-$t_{one-to-all}(SF)=2(t_s+mt_w)⌈𝑝/2⌉$
+```math
+t_{one-to-all}(SF)=2(t_s+mt_w)⌈𝑝/2⌉
+```
 
-![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2041.png)
+<a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2041.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2041.png" width="411" alt="image.png"></a>
 
 #### 超立方
 
 - 从高维到低维，依次进行播送
 
-$t_{one-to-all}(SF)=(t_s+mt_w)logp
-$
+```math
+t_{one-to-all}(SF)=(t_s+mt_w)logp
+```
 
-![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2042.png)
+<a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2042.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2042.png" width="460" alt="image.png"></a>
 
 ### CT
 
@@ -594,30 +596,34 @@ $
 
     - 其次已收到信包的处理器将它发送至p/4远的处理器
 
-$t_{one-to-all}(CT)=\sum\limits_{i=1}^{\log p}(𝑡_𝑠+𝑚𝑡_𝑤+t_h \frac{p}{2^i})=t_slogp+mt_wlogp+t_h(p-1)
-\approx(t_s+mt_w)logp$
+```math
+t_{one-to-all}(CT)=\sum\limits_{i=1}^{\log p}(𝑡_𝑠+𝑚𝑡_𝑤+t_h \frac{p}{2^i})=t_slogp+mt_wlogp+t_h(p-1)
+\approx(t_s+mt_w)logp
+```
 
-![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2043.png)
+<a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2043.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2043.png" width="316" alt="image.png"></a>
 
 #### 环绕网孔
 
-- 先完成一行中$\sqrt{p}$个处理器间的播送
+- 先完成一行中$`\sqrt{p}`$个处理器间的播送
 
-- 再同时进行各列中$\sqrt{p}$个处理器间的播送
+- 再同时进行各列中$`\sqrt{p}`$个处理器间的播送
 
 - 理解：还是环×2
 
-$t_{one-to-all}(CT)=(t_s+mt_w)\log p+2t_h (\sqrt{p}-1)
-$
+```math
+t_{one-to-all}(CT)=(t_s+mt_w)\log p+2t_h (\sqrt{p}-1)
+```
 
-![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2044.png)
+<a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2044.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2044.png" width="462" alt="image.png"></a>
 
 #### 超立方
 
 - 从高维到低维，依次进行播送
 
-$t_{one-to-all}(CT)=(t_s+mt_w)logp
-$
+```math
+t_{one-to-all}(CT)=(t_s+mt_w)logp
+```
 
 ## 多到多播送
 
@@ -627,10 +633,11 @@ $
 
 - 一系列以流水线方式工作的p个处理器将各自的信包依次同向传递
 
-$t_{all-to-all}(SF)=(t_s+mt_w)(p-1)
-$
+```math
+t_{all-to-all}(SF)=(t_s+mt_w)(p-1)
+```
 
-![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2045.png)
+<a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2045.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2045.png" width="396" alt="image.png"></a>
 
 #### 环绕网孔
 
@@ -640,10 +647,11 @@ $
 
 - 注意：此时的列播送的数据量和行不一样，因此不再是简单的乘2
 
-$t_{all-to-all}(SF)=2t_s(\sqrt{p}-1)+mt_w(p-1)
-$
+```math
+t_{all-to-all}(SF)=2t_s(\sqrt{p}-1)+mt_w(p-1)
+```
 
-![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2046.png)
+<a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2046.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2046.png" width="559" alt="image.png"></a>
 
 #### 超立方
 
@@ -651,25 +659,26 @@ $
 
 - 各处理器中的信包大小每次加倍
 
-$t_{all-to-all}(SF)
+```math
+t_{all-to-all}(SF)
 =\sum\limits_{i=1}^{\log p} (t_s+2^{i-1}mt_w)=t_s\log p+mt_w(p-1)
-$
+```
 
-![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2047.png)
+<a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2047.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2047.png" width="523" alt="image.png"></a>
 
 # 并行计算性能评测
 
-![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2048.png)
+<a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2048.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2048.png" width="620" alt="image.png"></a>
 
 ## Amdahl定律
 
 **固定负载的加速公式**
 
-![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2049.png)
+<a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2049.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2049.png" width="385" alt="image.png"></a>
 
 公式理解：要计算的东西就这么多（固定负债），能并行的部分越多（串行越少），加速比越大
 
-![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2050.png)
+<a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2050.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2050.png" width="620" alt="image.png"></a>
 
 - 参数解释
 
@@ -685,13 +694,13 @@ Tp: 并行分量的执行时间
 S: 加速比
 E: 效率
 
-![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2051.png)
+<a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2051.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2051.png" width="614" alt="image.png"></a>
 
 结合图表可以看到，随着串行占比上升加速比越来越低
 
 - Wo为额外开销
 
-![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2052.png)
+<a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2052.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2052.png" width="498" alt="image.png"></a>
 
 此处为什么Wo·n/W，这是因为实际代入f的时候是Ws/W=f，因为前面的式子不影响因此不写，但此处这一项消不掉
 
@@ -699,17 +708,17 @@ E: 效率
 
 **固定计算时间的加速公式**
 
-![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2053.png)
+<a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2053.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2053.png" width="605" alt="image.png"></a>
 
 公式理解：计算相同的时间，并行的处理器数目越多，加速比越大
 
-![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2054.png)
+<a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2054.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2054.png" width="620" alt="image.png"></a>
 
-![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2055.png)
+<a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2055.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2055.png" width="592" alt="image.png"></a>
 
 - Wo为额外开销
 
-![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2056.png)
+<a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2056.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2056.png" width="268" alt="image.png"></a>
 
 # PRAM模型
 
@@ -781,9 +790,9 @@ E: 效率
 
 
 
-![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2057.png)
+<a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2057.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2057.png" width="242" alt="image.png"></a>
 
-![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2058.png)
+<a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2058.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2058.png" width="489" alt="image.png"></a>
 
 ## 扫描
 
@@ -805,9 +814,9 @@ E: 效率
 
 
 
-![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2059.png)
+<a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2059.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2059.png" width="213" alt="image.png"></a>
 
-![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2060.png)
+<a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2060.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2060.png" width="461" alt="image.png"></a>
 
 - 左子树前缀和=父亲前缀和-右子树和
 
@@ -829,9 +838,9 @@ E: 效率
 
 
 
-![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2061.png)
+<a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2061.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2061.png" width="194" alt="image.png"></a>
 
-![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2062.png)
+<a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2062.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2062.png" width="620" alt="image.png"></a>
 
 ## 矩阵乘法
 
@@ -843,7 +852,7 @@ E: 效率
 
 - 并行算法1
 
-    - 处理器数：$n^2$
+    - 处理器数：$`n^2`$
 
     - 运行时间：O(n)
 
@@ -851,7 +860,7 @@ E: 效率
 
 
 
-![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2063.png)
+<a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2063.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2063.png" width="237" alt="image.png"></a>
 
 
 
@@ -859,7 +868,7 @@ E: 效率
 
 - 并行算法2
 
-    - 处理器数：$n^3$
+    - 处理器数：$`n^3`$
 
     - 运行时间：O(logn)
 
@@ -867,7 +876,7 @@ E: 效率
 
 
 
-![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2064.png)
+<a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2064.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2064.png" width="242" alt="image.png"></a>
 
 ## 串匹配
 
@@ -893,7 +902,7 @@ E: 效率
 
 
 
-![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2065.png)
+<a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2065.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2065.png" width="199" alt="image.png"></a>
 
 
 
@@ -909,7 +918,7 @@ E: 效率
 
 
 
-![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2066.png)
+<a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2066.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2066.png" width="208" alt="image.png"></a>
 
 ## 数组的秩
 
@@ -941,7 +950,7 @@ E: 效率
 
 
 
-![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2067.png)
+<a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2067.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2067.png" width="238" alt="image.png"></a>
 
 - 串行算法时间复杂度：O(logn)
 
@@ -961,9 +970,9 @@ E: 效率
 
 
 
-![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2068.png)
+<a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2068.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2068.png" width="204" alt="image.png"></a>
 
-![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2069.png)
+<a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2069.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2069.png" width="445" alt="image.png"></a>
 
 
 
@@ -971,7 +980,7 @@ E: 效率
 
 - 并行算法2
 
-    - 处理器数：$\sqrt{n}$
+    - 处理器数：$`\sqrt{n}`$
 
     - 运行时间：O(1)
 
@@ -979,9 +988,9 @@ E: 效率
 
 
 
-![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2070.png)
+<a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2070.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2070.png" width="225" alt="image.png"></a>
 
-![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2071.png)
+<a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2071.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2071.png" width="620" alt="image.png"></a>
 
 ## 归并
 
@@ -995,7 +1004,7 @@ E: 效率
 
 ### Batcher定理
 
-       任意一个长为2n的双调序列A从中间切成两半，分成等长的两个序列X和Y，然后X和Y相同位置的元素xi与yi比较，小的放到Min序列，大的放到Max序列。由此得到的Max序列和Min序列也是双调序列。且Min序列的每个元素小于或等于Max序列的每个元素。
+   任意一个长为2n的双调序列A从中间切成两半，分成等长的两个序列X和Y，然后X和Y相同位置的元素xi与yi比较，小的放到Min序列，大的放到Max序列。由此得到的Max序列和Min序列也是双调序列。且Min序列的每个元素小于或等于Max序列的每个元素。
 
 
 
@@ -1009,7 +1018,7 @@ E: 效率
 
 
 
-![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2072.png)
+<a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2072.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2072.png" width="280" alt="image.png"></a>
 
 - 例题
 
@@ -1017,7 +1026,7 @@ E: 效率
 
     注意这里是任意序列输入，因此需要先调整为双调，调整双调过程中是将段调整为单调（增），如果两个单调的合并，将后一个反转即可
 
-    ![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2073.png)
+    <a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2073.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2073.png" width="564" alt="image.png"></a>
 
 
 
@@ -1033,7 +1042,7 @@ E: 效率
 
 
 
-![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2074.png)
+<a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2074.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2074.png" width="343" alt="image.png"></a>
 
 ## 排序
 
@@ -1053,7 +1062,7 @@ E: 效率
 
 
 
-![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2075.png)
+<a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2075.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2075.png" width="295" alt="image.png"></a>
 
 ### 选择排序
 
@@ -1069,7 +1078,7 @@ E: 效率
 
 
 
-![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2076.png)
+<a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2076.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2076.png" width="318" alt="image.png"></a>
 
 ### 快速排序
 
@@ -1087,7 +1096,7 @@ E: 效率
 
     给定序列(3, 9, 5, 8, 0, 1, 4)，若运行PRAM-CRCW模型上的快速排序算法后得到了一颗完全二叉树，写出执行过程中数组*f*、*LC*、*RC*的变化。
 
-    ![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2077.png)
+    <a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2077.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2077.png" width="312" alt="image.png"></a>
 
 ## PSRS
 
@@ -1097,33 +1106,33 @@ E: 效率
 
 - 局部排序: 各处理器利用**串行排序**算法，排序n/p个数
 
-- 正则采样: 每台处理器各从自己的有序段中选取p个样本元素(各段的第0、$n/p^2$、$2n/p^2$、…个元素)
+- 正则采样: 每台处理器各从自己的有序段中选取p个样本元素(各段的第0、$`n/p^2`$、$`2n/p^2`$、…个元素)
 
-- 样本排序: 用一台处理器将所有$p^2$个样本元素用**串行排序**算法排序之
+- 样本排序: 用一台处理器将所有$`p^2`$个样本元素用**串行排序**算法排序之
 
-- 选择主元: 用一台处理器从$p^2$个样本元素中选取p-1个主元(第p、2p、…个元素)
+- 选择主元: 用一台处理器从$`p^2`$个样本元素中选取p-1个主元(第p、2p、…个元素)
 
 - 主元划分: 各处理器按主元将各自的有序段划分成p段
 
 - 归并排序: 各处理器对各段施行**归并排序**
 
-![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2078.png)
+<a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2078.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2078.png" width="620" alt="image.png"></a>
 
 时间复杂度分析：
 
 - 均匀划分:1
 
-- 局部排序: $\frac{n}{p}\log \frac{n}{p}$ （串行快排）
+- 局部排序: $`\frac{n}{p}\log \frac{n}{p}`$ （串行快排）
 
 - 正则采样:p（每个处理器内取p个）
 
-- 样本排序: $p^2 \log p^2$（串行快排）
+- 样本排序: $`p^2 \log p^2`$（串行快排）
 
 - 选择主元: p-1（单处理器取p-1个）
 
-- 主元划分: $(p-1)\log \frac{n}{p}$ （有p-1个值要插入，每个值相当于在串行找有序数组的秩（二分搜索））
+- 主元划分: $`(p-1)\log \frac{n}{p}`$ （有p-1个值要插入，每个值相当于在串行找有序数组的秩（二分搜索））
 
-- 归并排序: 各处理器对各段施行归并排序（串行p路归并，维护一个最小堆$\log p$，排序$\frac{n}{p}$个数（平均每个处理器是这么多））
+- 归并排序: 各处理器对各段施行归并排序（串行p路归并，维护一个最小堆$`\log p`$，排序$`\frac{n}{p}`$个数（平均每个处理器是这么多））
 
 # 矩阵乘法
 
@@ -1131,7 +1140,7 @@ E: 效率
 
 分块
 
-- A, B, C分成 $p=\sqrt{p}×\sqrt{p}$ 的方块阵$A_{i,j}$, $B_{i,j}$, $C_{i,j}$，大小均为$\frac{n}{\sqrt{p}}×\frac{n}{\sqrt{p}}$
+- A, B, C分成 $`p=\sqrt{p}×\sqrt{p}`$ 的方块阵$`A_{i,j}`$, $`B_{i,j}`$, $`C_{i,j}`$，大小均为$`\frac{n}{\sqrt{p}}×\frac{n}{\sqrt{p}}`$
 
 - 通信（多到多播送）：
 
@@ -1141,41 +1150,41 @@ E: 效率
 
 - 计算时间：
 
-    - $P_{i,j}$做 $C_{i,j}=\sum\limits_{k=0}^{\sqrt{p}-1}A_{i,k}\cdot B_{k,j}$
+    - $`P_{i,j}`$做 $`C_{i,j}=\sum\limits_{k=0}^{\sqrt{p}-1}A_{i,k}\cdot B_{k,j}`$
 
-![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2079.png)
+<a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2079.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2079.png" width="445" alt="image.png"></a>
 
 - 缺点是对处理器的存储要求过大
 
-    - 要$O(n^2/\sqrt{p})$，p个处理器共需要$O(n^2 \sqrt{p})$
+    - 要$`O(n^2/\sqrt{p})`$，p个处理器共需要$`O(n^2 \sqrt{p})`$
 
-    - 是串行算法的$\sqrt{p}$ 倍
+    - 是串行算法的$`\sqrt{p}`$ 倍
 
-    - 每个处理器有$2\sqrt{p}$个块（A、B都要存），每块大小为$n^2/p$
+    - 每个处理器有$`2\sqrt{p}`$个块（A、B都要存），每块大小为$`n^2/p`$
 
 ## Cannon算法
 
 核心：多到多播送，A和B矩阵分别播送
 
-![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2080.png)
+<a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2080.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2080.png" width="488" alt="image.png"></a>
 
 ## Fox算法
 
 核心：一到多播送
 
-![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2081.png)
+<a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2081.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2081.png" width="566" alt="image.png"></a>
 
 ## DNS
 
-![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2082.png)
+<a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2082.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2082.png" width="433" alt="image.png"></a>
 
-![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2083.png)
+<a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2083.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2083.png" width="619" alt="image.png"></a>
 
 # 三对角方程组的求解
 
 ## 奇偶求解法
 
-![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2084.png)
+<a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2084.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2084.png" width="620" alt="image.png"></a>
 
 分奇偶的时候一侧只留奇数项，一侧只留偶数项，数据不变的是中间项（比如a⑥+b⑦+c⑧，b一定为1，而a的系数就是⑥和⑦对应x的比值。中间是几代表这项留的就是x几，⑥⑦⑧留的是⑦，⑦对应回去是②③④，那就是x3）
 
@@ -1195,11 +1204,11 @@ E: 效率
 
 
 
-![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2085.png)
+<a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2085.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2085.png" width="296" alt="image.png"></a>
 
 
 
-![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2086.png)
+<a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2086.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2086.png" width="389" alt="image.png"></a>
 
 
 
@@ -1207,11 +1216,11 @@ E: 效率
 
 
 
-![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2087.png)
+<a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2087.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2087.png" width="389" alt="image.png"></a>
 
 
 
-![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2088.png)
+<a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2088.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2088.png" width="389" alt="image.png"></a>
 
 ## 无回代的高斯-约旦法
 
@@ -1227,26 +1236,26 @@ E: 效率
 
 
 
-![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2089.png)
+<a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2089.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2089.png" width="613" alt="image.png"></a>
 
 
 
-![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2090.png)
+<a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2090.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2090.png" width="613" alt="image.png"></a>
 
 
 
 
 
-![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2091.png)
+<a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2091.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2091.png" width="613" alt="image.png"></a>
 
 
 
-![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2092.png)
+<a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2092.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2092.png" width="401" alt="image.png"></a>
 
 # 离散傅氏变换的蝶式计算
 
-![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2093.png)
+<a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2093.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2093.png" width="364" alt="image.png"></a>
 
-![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2094.png)
+<a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2094.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2094.png" width="620" alt="image.png"></a>
 
 # 串行FFT递归算法

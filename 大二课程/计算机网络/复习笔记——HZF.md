@@ -2,7 +2,7 @@
 
 ## 网络结构
 
-![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image.png)
+<a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image.png" width="620" alt="image.png"></a>
 
 
 
@@ -49,7 +49,7 @@
 
 每个对象的HTTP响应时间= 建立TCP连接所需的RTT+ HTTP请求/响应所需的RTT+ 对象传输时间= 2RTT + 传输时间(每个文件需要两个RTT)
 
-![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%201.png)
+<a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%201.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%201.png" width="461" alt="image.png"></a>
 
 ### 3.持续HTTP
 
@@ -61,13 +61,13 @@
 
     ②HTTP服务端口号80，HTTPS服务端口号443
 
-    ![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%202.png)
+    <a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%202.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%202.png" width="620" alt="image.png"></a>
 
 1. 持续HTTP/2
 
      根据客户端指定的优先级决定对象的传输顺序将对象分割成小块，交替传输
 
-    ![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%203.png)
+    <a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%203.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%203.png" width="620" alt="image.png"></a>
 
 ## Email
 
@@ -81,17 +81,17 @@
 
 如下图域名指：www.server.com，URL是一整段
 
-![2020040700332932.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/2020040700332932.png)
+<a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/2020040700332932.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/2020040700332932.png" width="336" alt="2020040700332932.png"></a>
 
 ### DNS域名解析
 
 - 迭代查询
 
-![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%204.png)
+<a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%204.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%204.png" width="486" alt="image.png"></a>
 
 - 递归查询
 
-![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%205.png)
+<a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%205.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%205.png" width="491" alt="image.png"></a>
 
 # 传输层
 
@@ -99,7 +99,7 @@
 
 ### 区别
 
-![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%206.png)
+<a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%206.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%206.png" width="507" alt="image.png"></a>
 
 ### TCP
 
@@ -113,7 +113,7 @@
 
 4. 信道利用率
 
-    ![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%207.png)
+    <a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%207.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%207.png" width="436" alt="image.png"></a>
 
 1. 滑动窗口
 
@@ -127,7 +127,9 @@
 
     4. 序号有n比特位，发送窗口大小
 
-    $2^{n}-1$
+    ```math
+    2^{n}-1
+    ```
 
 1. 选择重传
 
@@ -137,7 +139,9 @@
 
     4. 序号有n比特位，发送窗口大小
 
-    $2^{n-1}$
+    ```math
+    2^{n-1}
+    ```
 
 #### 报文段结构
 
@@ -151,31 +155,37 @@
 
 5. 数据长度≤MSS（Maximum Segment Size 最大报文段长度）
 
-    ![](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%208.png)
+    <a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%208.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%208.png" width="305" alt=""></a>
 
 
 1. 超时间隔
 
     - 参数典型取值a=1/8
 
-    $RTT估计=(1-\alpha)*RTT估计+\alpha*RTT样本$
+    ```math
+    RTT估计=(1-\alpha)*RTT估计+\alpha*RTT样本
+    ```
 
     RTT偏差
 
     - 参数典型取值𝛽=0.25
 
-    $RTT偏差=(1-\beta)*RTT偏差+\beta*|RTT样本-RTT估计|$
+    ```math
+    RTT偏差=(1-\beta)*RTT偏差+\beta*|RTT样本-RTT估计|
+    ```
 
     超时间隔
 
-    $超时间隔=RTT估计+4RTT偏差$
+    ```math
+    超时间隔=RTT估计+4RTT偏差
+    ```
 
 #### 拥塞控制
 
-![](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%209.png)
+<a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%209.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%209.png" width="618" alt=""></a>
 
 
-![](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2010.png)
+<a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2010.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2010.png" width="620" alt=""></a>
 
 
 ### UDP
@@ -184,7 +194,7 @@
 
     接收方：求和结果16位全1，则不会发现错误
 
-![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2011.png)
+<a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2011.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2011.png" width="256" alt="image.png"></a>
 
 
 
@@ -192,7 +202,7 @@
 
 ## 网络层概述
 
-![](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2012.png)
+<a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2012.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2012.png" width="620" alt=""></a>
 
 
 - 控制平面：路由选择，管理
@@ -205,7 +215,7 @@
 
 ### IP数据报格式
 
-![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2013.png)
+<a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2013.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2013.png" width="373" alt="image.png"></a>
 
 - 首部长度：取值*4字节，例：最小值0101→5，5*4=20字节*
 
@@ -225,7 +235,7 @@
 
 1. 分类编址
 
-    ![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2014.png)
+    <a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2014.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2014.png" width="620" alt="image.png"></a>
 
     |类别|网络部分长度|网络个数|每个网络的主机个数|
 |-|-|-|-|
@@ -255,7 +265,7 @@
 
 3. 路由广播
 
-    ![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2015.png)
+    <a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2015.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2015.png" width="620" alt="image.png"></a>
 
 1. 地址聚合
 
@@ -263,7 +273,7 @@
 
     3. 减少路由信息的广播代价
 
-    ![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2016.png)
+    <a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2016.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2016.png" width="620" alt="image.png"></a>
 
 
 
@@ -273,13 +283,13 @@
 
 #### DHCP自动获取
 
-    1. 主机广播“DHCP Discover”报文
+1. 主机广播“DHCP Discover”报文
 
-    2. DHCP服务器以广播方式响应“DHCP Offer”报文
+2. DHCP服务器以广播方式响应“DHCP Offer”报文
 
-    3. 主机广播“DHCP Request”报文
+3. 主机广播“DHCP Request”报文
 
-    4. DHCP服务器以单播方式响应“DHCP ACK”报文
+4. DHCP服务器以单播方式响应“DHCP ACK”报文
 
 #### DHCP协议其他用途
 
@@ -295,7 +305,7 @@
 
 3. 替换目的地址（LAN IP地址，端口号）←（WAN IP地址，新端口号）
 
-    ![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2017.png)
+    <a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2017.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2017.png" width="620" alt="image.png"></a>
 
 
 
@@ -311,7 +321,7 @@
 
 ### 数据报格式
 
-![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2018.png)
+<a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2018.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2018.png" width="361" alt="image.png"></a>
 
 - 40字节首部
 
@@ -361,11 +371,11 @@
 
 - Bellman-Ford公式
 
-    ![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2019.png)
+    <a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2019.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2019.png" width="391" alt="image.png"></a>
 
 ### 可扩展的路由选择
 
-![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2020.png)
+<a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2020.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2020.png" width="620" alt="image.png"></a>
 
 - AS内路由选择协议
 
@@ -381,7 +391,7 @@
 
         - 路由器向AS内的所有其他路由器广播链路状态信息
 
-        ![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2021.png)
+        <a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2021.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2021.png" width="620" alt="image.png"></a>
 
     - RIP：距离向量路由算法
 
@@ -449,7 +459,7 @@
 
 - 在接收方，如果收到的数据不能被G整除，即检测出了差错；否则，没有检测出差错
 
-![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2022.png)
+<a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2022.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2022.png" width="433" alt="image.png"></a>
 
 ## 多路访问
 
@@ -519,7 +529,9 @@
 
     - t_trans = 最大长度帧的传输时间
 
-    $efficiency=\frac{1}{1+5t_{prop}/t_{trans}}$
+    ```math
+    efficiency=\frac{1}{1+5t_{prop}/t_{trans}}
+    ```
 
 - **传播时延 <= 传输时延 / 2**
 
@@ -547,7 +559,9 @@
 
 - 信道的最大数据速率
 
-$Max= 2Blog_2V bits/sec$
+```math
+Max= 2Blog_2V bits/sec
+```
 
 ## Shannon
 
@@ -555,4 +569,6 @@ $Max= 2Blog_2V bits/sec$
 
 - 信道的最大数据速率
 
-$Max=Blog_2(1+\frac{S}{N})bits/sec$
+```math
+Max=Blog_2(1+\frac{S}{N})bits/sec
+```

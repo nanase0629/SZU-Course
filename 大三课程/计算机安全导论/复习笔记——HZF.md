@@ -16,13 +16,17 @@
 
 ## 对称加密模型
 
-![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image.png)
+<a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image.png" width="620" alt="image.png"></a>
 
 - 对称加密/解密算法可表示为（C是密文，M是明文，K是私钥，E是加密算法，D是解密算法。）
 
-$C=E(K,M)$
+```math
+C=E(K,M)
+```
 
-$M=D(K,C)$
+```math
+M=D(K,C)
+```
 
 ### 安全要求
 
@@ -104,13 +108,13 @@ $M=D(K,C)$
 
 - 穷举搜索攻击（简单尝试每一个密钥，攻击时间与密钥空间大小成正比，下面表格列出穷举搜索不同大小的密钥所花费时间。）
 
-|密钥长度(比特)|密钥空间大小|以1秒加密$10^9$次的速率需要的时间|以1秒加密$10^{13}$次的速率需要的时间|
+|密钥长度(比特)|密钥空间大小|以1秒加密$`10^9`$次的速率需要的时间|以1秒加密$`10^{13}`$次的速率需要的时间|
 |-|-|-|-|
-|56|$2^{56} = 7.2 \times10^{16}$|$2^{55} ns = 1.125 $年|$1.0 $小时|
-|128|$2^{128} = 3.4 \times 10^{38}$|$2^{127} ns = 5.3 \times10^{21}$年|$5.3 \times10^{17}$年|
-|168|$2^{168} = 3.7 \times 10^{50}$|$2^{167} ns = 5.8 \times 10^{33}$年|$5.8 \times 10^{29}$年|
-|192|$2^{192} = 6.3 \times 10^{57}$|$2^{191} ns = 9.8 \times 10^{40}$年|$9.8 \times 10^{36}$年|
-|256|$2^{256} = 1.2 \times 10^{77}$|$2^{255} ns = 1.8 \times 10^{60}$年|$1.8 \times 10^{56}$年|
+|56|$`2^{56} = 7.2 \times10^{16}`$|$`2^{55} ns = 1.125`$年|$`1.0`$小时|
+|128|$`2^{128} = 3.4 \times 10^{38}`$|$`2^{127} ns = 5.3 \times10^{21}`$年|$`5.3 \times10^{17}`$年|
+|168|$`2^{168} = 3.7 \times 10^{50}`$|$`2^{167} ns = 5.8 \times 10^{33}`$年|$`5.8 \times 10^{29}`$年|
+|192|$`2^{192} = 6.3 \times 10^{57}`$|$`2^{191} ns = 9.8 \times 10^{40}`$年|$`9.8 \times 10^{36}`$年|
+|256|$`2^{256} = 1.2 \times 10^{77}`$|$`2^{255} ns = 1.8 \times 10^{60}`$年|$`1.8 \times 10^{56}`$年|
 
 ### 密码安全
 
@@ -132,7 +136,7 @@ $M=D(K,C)$
 
     - 若n较小时：为古典替换密码，易受频度分析法攻击。
 
-    - 若n较大时：映射本身构成密钥，密钥长度定义为$n *2^{n}$比特。实际应用中不大可能传输或保存如此多的密钥。
+    - 若n较大时：映射本身构成密钥，密钥长度定义为$`n *2^{n}`$比特。实际应用中不大可能传输或保存如此多的密钥。
 
 ### Feistel密码结构流程图
 
@@ -145,7 +149,7 @@ for i=1,...,16
 输出：<密文> <- LE[17]-RE[17]
 ```
 
-![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%201.png)
+<a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%201.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%201.png" width="376" alt="image.png"></a>
 
 ```C
 进行16次迭代后得到明文组：
@@ -156,7 +160,7 @@ for i=16,...,1
 输出：<明文> <- LE[0]-RE[0]
 ```
 
-![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%202.png)
+<a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%202.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%202.png" width="343" alt="image.png"></a>
 
 ### Feistel密码设计要素
 
@@ -182,51 +186,51 @@ for i=16,...,1
 
 #### DES介绍
 
-![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%203.png)
+<a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%203.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%203.png" width="509" alt="image.png"></a>
 
 - 初始置换
 
     输入明文后需要进行初始置换，采用的置换矩阵如下：
 
-![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%204.png)
+<a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%204.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%204.png" width="281" alt="image.png"></a>
 
-      同理在加密完成后还需要进行逆初始置换
+  同理在加密完成后还需要进行逆初始置换
 
-![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%205.png)
+<a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%205.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%205.png" width="280" alt="image.png"></a>
 
 - 轮函数
 
     > 对右半部分数据 Ri-1 进行如下操作：
 
-        1. Ri-1通过选择**扩展运算E**扩展成48-bit数据
+    1. Ri-1通过选择**扩展运算E**扩展成48-bit数据
 
-        2. 与子密钥Ki异或生成新的48-bit数据
+    2. 与子密钥Ki异或生成新的48-bit数据
 
-        3. 经过**压缩运算S**变成32-bit数据
+    3. 经过**压缩运算S**变成32-bit数据
 
-        4. 进行**置换运算P**
+    4. 进行**置换运算P**
 
-        5. 与左半部分数据Li-1进行异或
+    5. 与左半部分数据Li-1进行异或
 
-![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%206.png)
+<a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%206.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%206.png" width="413" alt="image.png"></a>
 
 **扩展运算E**
 
 按照扩展矩阵将32-bit数据扩展成48-bit
 
-![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%207.png)
+<a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%207.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%207.png" width="210" alt="image.png"></a>
 
 **压缩运算S**
 
 将48-bit数拆分为8份，每份6-bit（B1B2B3B4B5B6），B1B6组成的二进制转为十进制视为行，B2B3B4B5组成的二进制转为十进制视为列，然后从S-Box中取数（十进制），再转为4-bit二进制即可。
 
-![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%208.png)
+<a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%208.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%208.png" width="620" alt="image.png"></a>
 
 - 子密钥
 
     通过置换、移位生成每轮的子密钥
 
-![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%209.png)
+<a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%209.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%209.png" width="620" alt="image.png"></a>
 
 
 
@@ -234,19 +238,25 @@ for i=16,...,1
 
 - 两个密钥
 
-$C = E_{K1}(D_{K2}(E_{K1}(M)))
-$
+```math
+C = E_{K1}(D_{K2}(E_{K1}(M)))
+```
 
-$M = D_{K1}(E_{K2}(D_{K1}(C)))$
+```math
+M = D_{K1}(E_{K2}(D_{K1}(C)))
+```
 
 - 三个密钥
 
-$C = E_{K3}(D_{K2}(E_{K1}(M)))
-$
+```math
+C = E_{K3}(D_{K2}(E_{K1}(M)))
+```
 
-$M = D_{K1}(E_{K2}(D_{K3}(C)))$
+```math
+M = D_{K1}(E_{K2}(D_{K3}(C)))
+```
 
-![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2010.png)
+<a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2010.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2010.png" width="429" alt="image.png"></a>
 
 ### AES
 
@@ -270,9 +280,9 @@ $M = D_{K1}(E_{K2}(D_{K3}(C)))$
 
 假设AES使用128比特的密钥，其密钥被描述为一个字节方阵并将扩展成为一个子密钥数组w[i]（具有44个32比特字），4个不同的字（共128比特）用作每轮的轮密钥。
 
-AES的加密公式为$C = E(K,P)$，在加密函数E中，会执行一个轮函数，并且执行10次这个轮函数，这个轮函数的前9次执行的操作是一样的，只有第10次有所不同。
+AES的加密公式为$`C = E(K,P)`$，在加密函数E中，会执行一个轮函数，并且执行10次这个轮函数，这个轮函数的前9次执行的操作是一样的，只有第10次有所不同。
 
-![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2011.png)
+<a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2011.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2011.png" width="444" alt="image.png"></a>
 
 - 数据预处理
 
@@ -283,51 +293,51 @@ AES的加密公式为$C = E(K,P)$，在加密函数E中，会执行一个轮函�
 |
 |
 
-![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2012.png)
+<a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2012.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2012.png" width="556" alt="image.png"></a>
 
 - 字节替换
 
     通过定义一个S盒和一个逆S盒进行明文替换（加密过程）与还原（解密过程）。状态矩阵中每个字节的高4位作为行值，低4位作为列值，对应取出S盒或者逆S盒中对应的元素作为输出
 
-![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2013.png)
+<a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2013.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2013.png" width="620" alt="image.png"></a>
 
 - 行位移
 
     行移位是一个简单的左循环移位操作。当使用128 bit密钥时，状态矩阵的第0行不移位，第1行左移1字节，第2行左移2字节，第3行左移3字节。逆操作与之相对，进行右移即可
 
-![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2014.png)
+<a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2014.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2014.png" width="620" alt="image.png"></a>
 
 - 列混合
 
     列混合变换是通过矩阵相乘来实现的，经行移位后的状态矩阵与固定的矩阵相乘，得到混淆后的状态矩阵
 
-![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2015.png)
+<a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2015.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2015.png" width="620" alt="image.png"></a>
 
-    状态矩阵中的第j列(0 ≤j≤3)的列混合可以表示为下图所示
+状态矩阵中的第j列(0 ≤j≤3)的列混合可以表示为下图所示
 
-![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2016.png)
+<a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2016.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2016.png" width="260" alt="image.png"></a>
 
-    其中，矩阵元素的乘法和加法都是定义在基于$GF(2^8)$上的二元运算,并不是通常意义上的乘法和加法
+其中，矩阵元素的乘法和加法都是定义在基于$`GF(2^8)`$上的二元运算,并不是通常意义上的乘法和加法
 
-    此处举例0x02*S1
+此处举例0x02*S1
 
-![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2017.png)
+<a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2017.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2017.png" width="620" alt="image.png"></a>
 
-    如果a7为1，则进行异或运算，否则不进行。类似地，乘以(00000100)可以拆分成两次乘以(00000010)的运算
+如果a7为1，则进行异或运算，否则不进行。类似地，乘以(00000100)可以拆分成两次乘以(00000010)的运算
 
-![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2018.png)
+<a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2018.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2018.png" width="620" alt="image.png"></a>
 
-    乘以(0000 0011)可以拆分成先分别乘以(0000 0001)和(0000 0010)，再将两个乘积异或：
+乘以(0000 0011)可以拆分成先分别乘以(0000 0001)和(0000 0010)，再将两个乘积异或：
 
-![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2019.png)
+<a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2019.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2019.png" width="620" alt="image.png"></a>
 
 - 轮密钥加
 
     首先根据输入的密钥生成w[0]~w[3]，然后扩充40个w，总共44列的扩展密钥数组
 
-![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2020.png)
+<a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2020.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2020.png" width="620" alt="image.png"></a>
 
-    其中T是一个复杂函数，包括三个操作：字循环、字节替换和轮常量异或
+其中T是一个复杂函数，包括三个操作：字循环、字节替换和轮常量异或
 
 ## 分组密码工作模式
 
@@ -337,9 +347,13 @@ AES的加密公式为$C = E(K,P)$，在加密函数E中，会执行一个轮函�
 
     消息被独立分成分组进行加密，每一个分组是一个值，将会被替换，就像一个密码本一样，因此命名为电子密码本模式 ，每一个分组都是独立其它分组进行编码
 
-    $加密: C_i=E_K(P_i)$
+    ```math
+    加密: C_i=E_K(P_i)
+    ```
 
-    $解密：P_i=D_K(C_i)$
+    ```math
+    解密：P_i=D_K(C_i)
+    ```
 
     单一数值是可以安全传输，对于过长的消息，电子密码本模式可能不安全
 
@@ -347,11 +361,11 @@ AES的加密公式为$C = E(K,P)$，在加密函数E中，会执行一个轮函�
 
     加密：
 
-    ![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2021.png)
+    <a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2021.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2021.png" width="507" alt="image.png"></a>
 
     解密：
 
-    ![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2022.png)
+    <a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2022.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2022.png" width="517" alt="image.png"></a>
 
 - 安全分析
 
@@ -371,21 +385,25 @@ AES的加密公式为$C = E(K,P)$，在加密函数E中，会执行一个轮函�
 
     消息被切分成多个分组,在加密操作时每一个明文分组与前面密文分组相链接，使得同一明文分组将会产生不同的密文分组
 
-    $加密：C_i=E_K(P_iXOR C_{i-1})$
+    ```math
+    加密：C_i=E_K(P_iXOR C_{i-1})
+    ```
 
-    $解密：P_i=D_K(C_i)XORC_{i-1}$
+    ```math
+    解密：P_i=D_K(C_i)XORC_{i-1}
+    ```
 
-    其中$C_0 = IV$ 是初始向量,需要保密
+    其中$`C_0 = IV`$ 是初始向量,需要保密
 
 - 运行模式
 
     加密:
 
-    ![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2023.png)
+    <a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2023.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2023.png" width="511" alt="image.png"></a>
 
     解密：
 
-    ![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2024.png)
+    <a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2024.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2024.png" width="535" alt="image.png"></a>
 
 ### 密码反馈模式（CFB）
 
@@ -393,21 +411,25 @@ AES的加密公式为$C = E(K,P)$，在加密函数E中，会执行一个轮函�
 
     密码反馈模式能将任意分组密码转化成流密码，从而不需要对消息进行填充为分组的整数倍，还可以实时操作，充分利用传输信道
 
-    $加密：C_i=P_iXOR S[E_K(IV_{i-1})]$
+    ```math
+    加密：C_i=P_iXOR S[E_K(IV_{i-1})]
+    ```
 
-    $解密：P_i=C_iXOR S[E_K(IV_{i-1})]$
+    ```math
+    解密：P_i=C_iXOR S[E_K(IV_{i-1})]
+    ```
 
-    其中S[X]是取X的最高有效 s bit，$IV_0 $是初始向量需要保密, $IV_i$根据$C_i$进行更新
+    其中S[X]是取X的最高有效 s bit，$`IV_0`$是初始向量需要保密, $`IV_i`$根据$`C_i`$进行更新
 
 - 运行模式
 
     加密：
 
-    ![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2025.png)
+    <a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2025.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2025.png" width="620" alt="image.png"></a>
 
     解密：
 
-    ![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2026.png)
+    <a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2026.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2026.png" width="620" alt="image.png"></a>
 
 ### 输出反馈模式（OFB）
 
@@ -415,21 +437,25 @@ AES的加密公式为$C = E(K,P)$，在加密函数E中，会执行一个轮函�
 
     输出反馈模式类似于密码反馈模式，主要区别在于反馈的内容是加密器输出的随机数，而不是密文，因此不具有错误传播特性
 
-    $加密：C_i=P_iXOR S[E_K(IV_{i-1})]$
+    ```math
+    加密：C_i=P_iXOR S[E_K(IV_{i-1})]
+    ```
 
-    $解密：P_i=C_iXOR S[E_K(IV_{i-1})]$
+    ```math
+    解密：P_i=C_iXOR S[E_K(IV_{i-1})]
+    ```
 
-    其中S[X]是取X的最高有效 s bit，$IV_0 $是初始向量需要保密, $IV_i$随着加密一直更新
+    其中S[X]是取X的最高有效 s bit，$`IV_0`$是初始向量需要保密, $`IV_i`$随着加密一直更新
 
 - 运行模式
 
     加密：
 
-    ![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2027.png)
+    <a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2027.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2027.png" width="620" alt="image.png"></a>
 
     解密：
 
-    ![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2028.png)
+    <a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2028.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2028.png" width="620" alt="image.png"></a>
 
 ### 计数器模式（CTR）
 
@@ -437,19 +463,23 @@ AES的加密公式为$C = E(K,P)$，在加密函数E中，会执行一个轮函�
 
     计算器模式在ATM（异步传输模式）网络安全和IPSec早有应用。类似于密码反馈模式，但不是加密反馈值，而是加密每个计数值，然后再对明文分组进行异或操作。每个明文分组必须有不同的密钥和计数值，而且从不重复使用
 
-    $加密：C_i=P_iXORE_K(i)$
+    ```math
+    加密：C_i=P_iXORE_K(i)
+    ```
 
-    $解密：P_i=C_iXORE_K(i)$
+    ```math
+    解密：P_i=C_iXORE_K(i)
+    ```
 
 - 运行模式
 
     加密：
 
-    ![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2029.png)
+    <a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2029.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2029.png" width="579" alt="image.png"></a>
 
     解密：
 
-    ![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2030.png)
+    <a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2030.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2030.png" width="578" alt="image.png"></a>
 
 - 优点
 
@@ -525,7 +555,7 @@ AES的加密公式为$C = E(K,P)$，在加密函数E中，会执行一个轮函�
 
 ### 图示随机数和伪随机数生成器
 
-![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2031.png)
+<a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2031.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2031.png" width="564" alt="image.png"></a>
 
 ### 随机数算法设计
 
@@ -553,7 +583,7 @@ AES的加密公式为$C = E(K,P)$，在加密函数E中，会执行一个轮函�
 
 ### 流密码结构
 
-![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2032.png)
+<a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2032.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2032.png" width="615" alt="image.png"></a>
 
 ### 流密码设计考虑因素
 
@@ -595,19 +625,19 @@ AES的加密公式为$C = E(K,P)$，在加密函数E中，会执行一个轮函�
 
     S的256个元素(每个元素一个字节)按升序分别设置为0~255，然后创建一个临时向量T，根据keylen字节长度的密钥K循环赋值给T
 
-![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2033.png)
+<a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2033.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2033.png" width="291" alt="image.png"></a>
 
 - 初始置换S
 
     用T产生S的初始置换，从S[0]~S[255]，对每个S[i]，根据T[i]确定的标签值，并将S[i]置换为S的另一字节
 
-![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2034.png)
+<a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2034.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2034.png" width="279" alt="image.png"></a>
 
 - 密钥流产生及加密
 
     对每个S[i]，根据S[i]的标签值，将S[i]与S的另一字节置换，再依此选出的密钥值S[t]与明文异或
 
-![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2035.png)
+<a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2035.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2035.png" width="269" alt="image.png"></a>
 
 # 非对称加密
 
@@ -621,7 +651,7 @@ AES的加密公式为$C = E(K,P)$，在加密函数E中，会执行一个轮函�
 
 ### 公钥密码模型
 
-![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2036.png)
+<a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2036.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2036.png" width="620" alt="image.png"></a>
 
 - 私钥仅自己知道，降低密钥泄露风险
 
@@ -648,13 +678,17 @@ AES的加密公式为$C = E(K,P)$，在加密函数E中，会执行一个轮函�
 
 #### RSA介绍
 
-$C=M^emodn 0\leq M<n$
+```math
+C=M^emodn 0\leq M<n
+```
 
-$M=c^dmod n$
+```math
+M=c^dmod n
+```
 
 - 随机选择两个大素数: p, q, 并计算他们的乘积 n=p×q 作为加密和解密时的模
 
-- 接着计算n的欧拉函数值 $ø(n)=(p-1)(q-1)$
+- 接着计算n的欧拉函数值 $`ø(n)=(p-1)(q-1)`$
 
 - 选择与n互素的加密密钥 e , 满足1<e<ø(n), gcd(e,ø(n))=1
 
@@ -684,17 +718,19 @@ $M=c^dmod n$
 
 - 每一个用户(例如 A和B) 产生他们的密钥
 
-    - 选择一个私钥(数字): $x_A < q $， $x_B < q$
+    - 选择一个私钥(数字): $`x_A < q`$， $`x_B < q`$
 
-    - 计算公开密钥：$ y_A = a^{x_A} mod q$， $y_B = a^{x_B} mod q$
+    - 计算公开密钥：$`y_A = a^{x_A} mod q`$， $`y_B = a^{x_B} mod q`$
 
-- 公开密钥($y_A$和$y_B$ )，保留私钥($x_A$和$x_B$ )
+- 公开密钥($`y_A`$和$`y_B`$ )，保留私钥($`x_A`$和$`x_B`$ )
 
-    $K_{AB} = a^{x_A x_B} mod q$
+    ```math
+    K_{AB} = a^{x_A x_B} mod q
+    ```
 
-    = $y_A ^{x_B} mod q$ (B 使用这个公式计算)
+    = $`y_A ^{x_B} mod q`$ (B 使用这个公式计算)
 
-    = $y_B^{x_A} mod q$ (A 使用这个公式计算)
+    = $`y_B^{x_A} mod q`$ (A 使用这个公式计算)
 
 ### Diffie-Hellman安全分析
 
@@ -708,16 +744,17 @@ Diffie-Hellman的安全性在于，虽然计算模幂运算相对容易，但计
 
 ### Shamiar秘密共享方法
 
-假设有秘密K，任取随机数$a_1, a_2,…, a_{t-1}$, 通过构造如下多项式：
+假设有秘密K，任取随机数$`a_1, a_2,…, a_{t-1}`$, 通过构造如下多项式：
 
-$f(x) = K+a_1x+…+a_{t-1}x^{t-1}
-$
+```math
+f(x) = K+a_1x+…+a_{t-1}x^{t-1}
+```
 
-其中所有的运算都在有限域F中进行，任取n个数$x_1, x_2,…, x_n$分别带入多项式得到$f(x_1), f(x_2) ,…, f(x_n)$，并将$(x_1, f(x_1)), (x_2, f(x_2) ),…, (x_n, f(x_n))$分发给n个用户
+其中所有的运算都在有限域F中进行，任取n个数$`x_1, x_2,…, x_n`$分别带入多项式得到$`f(x_1), f(x_2) ,…, f(x_n)`$，并将$`(x_1, f(x_1)), (x_2, f(x_2) ),…, (x_n, f(x_n))`$分发给n个用户
 
 只有收集到t个人的数据，代入并求解多项式系数
 
-![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2037.png)
+<a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2037.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2037.png" width="620" alt="image.png"></a>
 
 ## 数字签名
 
@@ -733,7 +770,7 @@ $
 
 采用公钥密码的私钥进行签名，公钥可以进行验证
 
-![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2038.png)
+<a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2038.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2038.png" width="620" alt="image.png"></a>
 
 - 利用公钥密码对整个文件进行加密操作，运行速度受文件大小影响，运行效率低。
 
@@ -743,7 +780,7 @@ $
 
 发送方A先应用散列函数对文件生成摘要值，再采用A的私钥对摘要值S进行签名
 
-![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2039.png)
+<a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2039.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2039.png" width="620" alt="image.png"></a>
 
 ### 散列函数
 
@@ -771,27 +808,27 @@ $
 
 - 穷举搜索法：安全强度完全依赖于算法生成的散列码长度。攻击一个长度为n的散列码所付出的代价为
 
-![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2040.png)
+<a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2040.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2040.png" width="260" alt="image.png"></a>
 
 ### SHA
 
 |SHA参数比较|SHA-1|SHA-224|SHA-256|SHA-384|SHA-512|
 |-|-|-|-|-|-|
 |消息摘要大小|160|224|256|384|512|
-|消息大小|$<2^{64}$|$<2^{64}$|$<2^{64}$|$<2^{128}$|$<2^{128}$|
+|消息大小|$`<2^{64}`$|$`<2^{64}`$|$`<2^{64}`$|$`<2^{128}`$|$`<2^{128}`$|
 |块大小|512|512|512|1024|1024|
 |字大小|32|32|32|64|64|
 |步骤数|80|64|64|80|80|
 
 #### SHA-512介绍
 
-SHA-512以最大长度不超过$2^{128}$比特的消息作为输入，以1024比特的数据块进行处理，生成512比特的消息摘要输出
+SHA-512以最大长度不超过$`2^{128}`$比特的消息作为输入，以1024比特的数据块进行处理，生成512比特的消息摘要输出
 
-![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2041.png)
+<a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2041.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2041.png" width="620" alt="image.png"></a>
 
 - 追加填充比特，使其填充后的长度模1024同余896，填充部分是由单个比特1接所需个数的比特0构成
 
-- 追加长度。将128比特的数据块追加在消息上，所以消息长度小于$2^{128}$
+- 追加长度。将128比特的数据块追加在消息上，所以消息长度小于$`2^{128}`$
 
 - 初始化散列缓冲区。用512比特的缓冲区保存散列函数中间和最终结果。缓冲区是8个64比特的寄存器（a,b,c,d,e,f,g,h）
 
@@ -811,7 +848,7 @@ SHA-512以最大长度不超过$2^{128}$比特的消息作为输入，以1024比
 
 ### 消息认证码
 
-![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2042.png)
+<a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2042.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2042.png" width="449" alt="image.png"></a>
 
 - 接收者可以确认消息没有被篡改
 
@@ -831,7 +868,7 @@ SHA-512以最大长度不超过$2^{128}$比特的消息作为输入，以1024比
 
 #### 传统密码加密Hash方法
 
-![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2043.png)
+<a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2043.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2043.png" width="612" alt="image.png"></a>
 
 - 发送者和接收者共享同一密钥，可以保证认证码私密性，实现消息认证功能
 
@@ -839,7 +876,7 @@ SHA-512以最大长度不超过$2^{128}$比特的消息作为输入，以1024比
 
 #### 公钥密码加密Hash方法
 
-![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2044.png)
+<a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2044.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2044.png" width="620" alt="image.png"></a>
 
 - 发送者用私钥进行加密，只有自己的公钥可以解密，提供数字签名和消息认证功能。
 
@@ -847,11 +884,11 @@ SHA-512以最大长度不超过$2^{128}$比特的消息作为输入，以1024比
 
 #### 没有使用加密的Hash方法
 
-![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2045.png)
+<a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2045.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2045.png" width="615" alt="image.png"></a>
 
-- 发送者A和接收者B共享秘密值$S_{AB}$。A计算消息与$S_{AB}$的散列函数值发送给B，由B计算散列值进行比较。
+- 发送者A和接收者B共享秘密值$`S_{AB}`$。A计算消息与$`S_{AB}`$的散列函数值发送给B，由B计算散列值进行比较。
 
-- 实际没有发送$S_{AB}$，攻击者无法得到$S_{AB}$并篡改消息
+- 实际没有发送$`S_{AB}`$，攻击者无法得到$`S_{AB}`$并篡改消息
 
 无须整体加密的技术优点：
 
@@ -867,21 +904,21 @@ SHA-512以最大长度不超过$2^{128}$比特的消息作为输入，以1024比
 
 HMAC算法可以用下面式子表示：
 
-![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2046.png)
+<a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2046.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2046.png" width="460" alt="image.png"></a>
 
-期中$K^{+}$是为使b位长而在K左边填充0后得到的结果，opad(01011100)，ipad(00110110)是指定的填充常量。H是嵌入的散列函数，例如：MD5，SHA-2等
+期中$`K^{+}`$是为使b位长而在K左边填充0后得到的结果，opad(01011100)，ipad(00110110)是指定的填充常量。H是嵌入的散列函数，例如：MD5，SHA-2等
 
-![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2047.png)
+<a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2047.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2047.png" width="322" alt="image.png"></a>
 
 #### 基于分组密码的消息认证码（CMAC）
 
-- 当消息长度是密码块b的整数倍数n时，采用k比特的加密密钥K和n比特的密钥$K_1$。
+- 当消息长度是密码块b的整数倍数n时，采用k比特的加密密钥K和n比特的密钥$`K_1`$。
 
-    ![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2048.png)
+    <a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2048.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2048.png" width="620" alt="image.png"></a>
 
-- 当消息长度不是密码块b的整数倍时，对最后一块数据进行填充（一位1和若干0组成），然后采用k比特的加密密钥K和n比特的密钥$K_2$。
+- 当消息长度不是密码块b的整数倍时，对最后一块数据进行填充（一位1和若干0组成），然后采用k比特的加密密钥K和n比特的密钥$`K_2`$。
 
-    ![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2049.png)
+    <a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2049.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2049.png" width="620" alt="image.png"></a>
 
 #### 具有密码块链式信息认证码的计数器
 
@@ -893,7 +930,7 @@ HMAC算法可以用下面式子表示：
 
 - CMAC认证算法
 
-![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2050.png)
+<a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2050.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2050.png" width="620" alt="image.png"></a>
 
 # 密钥分发与认证（不考）
 
@@ -901,18 +938,18 @@ HMAC算法可以用下面式子表示：
 
 #### 一个简单的认证会话
 
-![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2051.png)
+<a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2051.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2051.png" width="451" alt="image.png"></a>
 
 |参数|物理意义|
 |-|-|
 |C|客户端|
 |AS|认证服务器|
 |V|服务器|
-|$ID_C$|客户端上用户的身份标识|
-|$ID_V$|服务器的身份标识|
-|$P_C$|客户端上用户的口令|
-|$AD_C$|客户端的网络地址|
-|$K_V$|认证服务器何服务器间共享的加密密钥|
+|$`ID_C`$|客户端上用户的身份标识|
+|$`ID_V`$|服务器的身份标识|
+|$`P_C`$|客户端上用户的口令|
+|$`AD_C`$|客户端的网络地址|
+|$`K_V`$|认证服务器何服务器间共享的加密密钥|
 
 认证会话流程
 
@@ -932,7 +969,7 @@ HMAC算法可以用下面式子表示：
 
 #### 一个更安全的认证会话（引入TGS）
 
-![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2052.png)
+<a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2052.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2052.png" width="620" alt="image.png"></a>
 
 认证会话流程
 
@@ -962,15 +999,15 @@ HMAC算法可以用下面式子表示：
 
 #### 实际的Kerberos协议
 
-![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2053.png)
+<a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2053.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2053.png" width="494" alt="image.png"></a>
 
-- 用于获取票据授权票据的认证服务交换，给客户端C和TGS服务器分配了临时会话密钥$K_{C,tgs}$用于相互认证
+- 用于获取票据授权票据的认证服务交换，给客户端C和TGS服务器分配了临时会话密钥$`K_{C,tgs}`$用于相互认证
 
-![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2054.png)
+<a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2054.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2054.png" width="478" alt="image.png"></a>
 
-- 用于获取服务授权票据的票据授权服务交换，给客户端C和请求服务器V分配了临时会话密钥$K_{C,V}$用于相互认证
+- 用于获取服务授权票据的票据授权服务交换，给客户端C和请求服务器V分配了临时会话密钥$`K_{C,V}`$用于相互认证
 
-![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2055.png)
+<a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2055.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2055.png" width="474" alt="image.png"></a>
 
 - 为获得服务而进行的客户端服务器认证交换
 
@@ -996,7 +1033,7 @@ X.509定义了一个使用公钥证书存储库向其用户提供认证服务的
 
 - 基于公钥加密体制和数字签名的作用
 
-![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2056.png)
+<a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2056.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2056.png" width="620" alt="image.png"></a>
 
 ### 公钥基础设施的主要要素
 
@@ -1010,7 +1047,7 @@ X.509定义了一个使用公钥证书存储库向其用户提供认证服务的
 
 - 存储库：用来存储证书和CRL/会
 
-![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2057.png)
+<a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2057.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2057.png" width="521" alt="image.png"></a>
 
 ### 公钥基础设施管理作用
 
@@ -1062,7 +1099,7 @@ X.509定义了一个使用公钥证书存储库向其用户提供认证服务的
 
 #### 通用身份管理框架
 
-![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2058.png)
+<a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2058.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2058.png" width="433" alt="image.png"></a>
 
 - 委托人：身份持有者，想要接入网络资源和服务的用户
 
@@ -1086,7 +1123,7 @@ X.509定义了一个使用公钥证书存储库向其用户提供认证服务的
 
 #### 联合身份操作
 
-![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2059.png)
+<a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2059.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2059.png" width="620" alt="image.png"></a>
 
 # 恶意软件
 
@@ -1221,11 +1258,11 @@ X.509定义了一个使用公钥证书存储库向其用户提供认证服务的
 
     - 直接DDOS攻击
 
-    ![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2060.png)
+    <a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2060.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2060.png" width="620" alt="image.png"></a>
 
     - 反射DDoS攻击
 
-    ![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2061.png)
+    <a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2061.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2061.png" width="575" alt="image.png"></a>
 
 - DoS：拒绝服务攻击
 
@@ -1241,11 +1278,11 @@ X.509定义了一个使用公钥证书存储库向其用户提供认证服务的
 
 [【信息安全原理】——IP及路由安全（学习笔记）_protocol:encap security payload(50)是什么意思?-CSDN博客](https://blog.csdn.net/HinsCoder/article/details/133935709)
 
-![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2062.png)
+<a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2062.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2062.png" width="620" alt="image.png"></a>
 
 ## IPSec
 
-![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2063.png)
+<a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2063.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2063.png" width="544" alt="image.png"></a>
 
 ### IPSec优点
 
@@ -1303,9 +1340,9 @@ X.509定义了一个使用公钥证书存储库向其用户提供认证服务的
 
 
 
-![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2064.png)
+<a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2064.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2064.png" width="550" alt="image.png"></a>
 
-![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2065.png)
+<a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2065.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2065.png" width="555" alt="image.png"></a>
 
 # 防火墙
 
@@ -1391,13 +1428,13 @@ X.509定义了一个使用公钥证书存储库向其用户提供认证服务的
 
 具有数据包过滤功能的路由器叫屏蔽路由器，具有数据包过滤功能的主机叫屏蔽主机。
 
-![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2066.png)
+<a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2066.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2066.png" width="620" alt="image.png"></a>
 
 ### 双穴主机
 
 有两个网络接口的计算机系统，一个接口连接内部网，一个接口连接外部网。
 
-![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2067.png)
+<a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2067.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2067.png" width="620" alt="image.png"></a>
 
 ### 堡垒主机
 
@@ -1407,7 +1444,7 @@ X.509定义了一个使用公钥证书存储库向其用户提供认证服务的
 
 它是在被保护网络和Internet之间设置了一个独立的子网作为防火墙。
 
-![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2068.png)
+<a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2068.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2068.png" width="620" alt="image.png"></a>
 
 ## 防火墙的性能指标
 
@@ -1435,7 +1472,7 @@ X.509定义了一个使用公钥证书存储库向其用户提供认证服务的
 
 工作原理
 
-![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2069.png)
+<a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2069.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2069.png" width="612" alt="image.png"></a>
 
 - 数据采集：
 采集内容包括**系统、网络、数据**及**用户**活动的状态和行为。需要在计算机网络系统中的若干不同**关键点**（不同网段和不同主机）收集信息。入侵检测的效果很大程度上依赖于收集信息的**可靠性**和**正确性**。要保证入侵检测系统软件本身的**完整性**，防止被篡改而收集到错误的信息 。
@@ -1460,7 +1497,7 @@ X.509定义了一个使用公钥证书存储库向其用户提供认证服务的
 
     - 网络入侵检测系统NIDS
 
-    ![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2070.png)
+    <a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2070.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2070.png" width="620" alt="image.png"></a>
 
 - 分析方法分类
 
@@ -1468,7 +1505,7 @@ X.509定义了一个使用公钥证书存储库向其用户提供认证服务的
 
     - 误用检测模型
 
-    ![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2071.png)
+    <a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2071.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2071.png" width="620" alt="image.png"></a>
 
 - 时效性分类
 
@@ -1512,7 +1549,7 @@ X.509定义了一个使用公钥证书存储库向其用户提供认证服务的
 
 5. 接收方使用加密算法及摘要，验证消息正确性
 
-![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2072.png)
+<a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2072.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2072.png" width="620" alt="image.png"></a>
 
 ### 消息保密
 
@@ -1526,7 +1563,7 @@ X.509定义了一个使用公钥证书存储库向其用户提供认证服务的
 
 5. 接收方进而解密消息
 
-![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2073.png)
+<a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2073.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2073.png" width="620" alt="image.png"></a>
 
 ### 消息认证及加密
 
@@ -1536,7 +1573,7 @@ X.509定义了一个使用公钥证书存储库向其用户提供认证服务的
 
 - 附加会话密钥
 
-![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2074.png)
+<a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2074.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2074.png" width="620" alt="image.png"></a>
 
 默认情况下，PGP签名后、加密前压缩待加密消息
 
@@ -1558,8 +1595,8 @@ X.509定义了一个使用公钥证书存储库向其用户提供认证服务的
 
 
 
-![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2075.png)
+<a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2075.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2075.png" width="555" alt="image.png"></a>
 
 
 
-![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2076.png)
+<a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2076.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2076.png" width="424" alt="image.png"></a>

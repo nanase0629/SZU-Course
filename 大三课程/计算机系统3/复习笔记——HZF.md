@@ -31,7 +31,7 @@
 |操作码|第一个源寄存器|目的寄存器|第二个源操作数|
 |6|5|5|16|
 
-![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image.png)
+<a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image.png" width="620" alt="image.png"></a>
 
 ## J型指令
 
@@ -40,25 +40,25 @@
 |操作码|地址|
 |6|26|
 
-跳转位置$Target = PC_{31...28}:(address\times4)$
+跳转位置$`Target = PC_{31...28}:(address\times4)`$
 
 # 运算
 
 ## 乘法器
 
-![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%201.png)
+<a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%201.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%201.png" width="417" alt="image.png"></a>
 
 ## 优化后的乘法器
 
-![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%202.png)
+<a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%202.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%202.png" width="515" alt="image.png"></a>
 
 ## 除法器
 
-![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%203.png)
+<a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%203.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%203.png" width="433" alt="image.png"></a>
 
 ## 优化后的除法器
 
-![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%204.png)
+<a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%204.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%204.png" width="515" alt="image.png"></a>
 
 ## 浮点数
 
@@ -73,8 +73,8 @@
 
 ||全0|全1，且尾数为0|全1，但尾数不为0|规格数|
 |-|-|-|-|-|
-|单精度|$2^{1-127}$，尾数隐藏位是0|无穷大|NaN|$[2^{1-127},2^{254-127}]$|
-|双精度|$2^{1-1023}$，尾数隐藏位是0|无穷大|NaN|$[2^{1-1023},2^{2046-1023}]$|
+|单精度|$`2^{1-127}`$，尾数隐藏位是0|无穷大|NaN|$`[2^{1-127},2^{254-127}]`$|
+|双精度|$`2^{1-1023}`$，尾数隐藏位是0|无穷大|NaN|$`[2^{1-1023},2^{2046-1023}]`$|
 
 ## 浮点数加法运算
 
@@ -88,7 +88,7 @@
 
 ### 规格化
 
-需要表示成$1.xxx \times2^{y}$
+需要表示成$`1.xxx \times2^{y}`$
 
 ### 舍入
 
@@ -130,7 +130,7 @@
 
 ## 浮点数加法硬件
 
-![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%205.png)
+<a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%205.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%205.png" width="576" alt="image.png"></a>
 
 # 处理器
 
@@ -149,7 +149,7 @@
 
 ## 控制单元
 
-![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%206.png)
+<a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%206.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%206.png" width="540" alt="image.png"></a>
 
 |信号名|无效时的含义|有效时的含义|
 |-|-|-|
@@ -189,17 +189,23 @@
 
 - 最大吞吐量：流水线在达到稳定状态后所得到的吞吐率
 
-    $T_{pmax}=\frac{1}{Δt}$
+    ```math
+    T_{pmax}=\frac{1}{Δt}
+    ```
 
 - 实际吞吐量：m段流水线完成n个任务所达到的吞吐率
 
-    $T_p=\frac{n}{((m-1)+n)*Δt}$
+    ```math
+    T_p=\frac{n}{((m-1)+n)*Δt}
+    ```
 
 ### 流水线的加速比
 
 - 加速比：非流水线与m段流水线的速度比
 
-    $S_p=\frac{n*m*Δt}{((m-1)+n)*Δt}=\frac{n*m}{m-1+n}$
+    ```math
+    S_p=\frac{n*m*Δt}{((m-1)+n)*Δt}=\frac{n*m}{m-1+n}
+    ```
 
 ## 流水线冒险
 
@@ -237,7 +243,7 @@
 
 各级之间需要增加流水线寄存器，用于记录前一时钟周期产生的结果
 
-![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%207.png)
+<a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%207.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%207.png" width="555" alt="image.png"></a>
 
 ## 流水线控制信号
 
@@ -245,21 +251,21 @@
 
 
 
-![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%208.png)
+<a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%208.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%208.png" width="620" alt="image.png"></a>
 
 
 
-![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%209.png)
+<a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%209.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%209.png" width="592" alt="image.png"></a>
 
 ### 数据冒险&旁路/前推
 
-这个图感觉画的不好，ID/EX流水线寄存器应该在EX/MEM或MEM/WB的左侧，才能符合流水线顺序。需要注意以下的前推在遇到寄存器$zero时无需使用，因为0号寄存器值恒为0
+这个图感觉画的不好，ID/EX流水线寄存器应该在EX/MEM或MEM/WB的左侧，才能符合流水线顺序。需要注意以下的前推在遇到寄存器 `$zero` 时无需使用，因为0号寄存器值恒为0
 
-![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2010.png)
+<a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2010.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2010.png" width="620" alt="image.png"></a>
 
 流水线示意图
 
-![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2011.png)
+<a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2011.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2011.png" width="620" alt="image.png"></a>
 
 
 
@@ -302,7 +308,7 @@ if (MEM/WB.RegWrite and (MEM/WB.RegisterRd ≠ 0)
 
 ```
 
-![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2012.png)
+<a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2012.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2012.png" width="620" alt="image.png"></a>
 
 ### 取数lw：冒险与阻塞
 
@@ -318,7 +324,7 @@ ID/EX.MemRead and ((ID/EX.RegisterRt = IF/ID.RegisterRs) or (ID/EX.RegisterRt = 
 
     - 组织PC和IF/ID寄存器的更新（维持不变）
 
-![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2013.png)
+<a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2013.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2013.png" width="620" alt="image.png"></a>
 
 ### 控制冒险/分支冒险
 
@@ -328,7 +334,7 @@ ID/EX.MemRead and ((ID/EX.RegisterRt = IF/ID.RegisterRs) or (ID/EX.RegisterRt = 
 
 ### 流水线全图
 
-![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2014.png)
+<a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2014.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2014.png" width="620" alt="image.png"></a>
 
 ### 带有异常处理的流水线
 
@@ -342,13 +348,13 @@ ID/EX.MemRead and ((ID/EX.RegisterRt = IF/ID.RegisterRs) or (ID/EX.RegisterRt = 
 
     - 此例子异常不会在MEM和WB产生，无须后续的撤销动作
 
-![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2015.png)
+<a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2015.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2015.png" width="620" alt="image.png"></a>
 
 # 存储
 
 ## 磁盘访问
 
-![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2016.png)
+<a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2016.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2016.png" width="516" alt="image.png"></a>
 
 ## Cache
 
@@ -382,8 +388,8 @@ ID/EX.MemRead and ((ID/EX.RegisterRt = IF/ID.RegisterRs) or (ID/EX.RegisterRt = 
 
 
 
-![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2017.png)
+<a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2017.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2017.png" width="471" alt="image.png"></a>
 
 
 
-![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2018.png)
+<a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2018.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2018.png" width="443" alt="image.png"></a>

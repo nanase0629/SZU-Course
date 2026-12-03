@@ -40,7 +40,7 @@
 
 - 笛卡儿积：A×B={(a,b)|a∈A&b∈B}
 
-- 幂集：A的幂集，该集合是由A的所有子集组成的，记作$2^A$
+- 幂集：A的幂集，该集合是由A的所有子集组成的，记作$`2^A`$
 
 - 补集：A补集是由U中的、不在A中的所有元素组成的集合
 
@@ -48,7 +48,7 @@
 
 ### 二元关系
 
-- 任意的R$\subseteq$A×B，R是A到B的二元关系
+- 任意的R$`\subseteq`$A×B，R是A到B的二元关系
 
 - (a，b) ∈R，也可表示为：aRb
 
@@ -58,25 +58,25 @@
 
 ### 二元关系的性质
 
-- 自反性：$ {\forall}$a∈A, (a,a) ∈R
+- 自反性：$`{\forall}`$a∈A, (a,a) ∈R
 
-- 对称性：$ {\forall}$a,b∈A, (a,b)∈R则(b,a) ∈R
+- 对称性：$`{\forall}`$a,b∈A, (a,b)∈R则(b,a) ∈R
 
-- 传递性：$ {\forall}$a,b,c∈A, (a,b)∈R, (b,c)∈R, 则(a,c) ∈R
+- 传递性：$`{\forall}`$a,b,c∈A, (a,b)∈R, (b,c)∈R, 则(a,c) ∈R
 
 - 等价关系：具有自反性、对称性、传递性的二元关系
 
 ### 等价类
 
-S的满足如下要求的划分：$S_1$、$S_2$、$S_3$、…、$S_n$…称为S关于R的等价划分，$S_i$称为等价类。
+S的满足如下要求的划分：$`S_1`$、$`S_2`$、$`S_3`$、…、$`S_n`$…称为S关于R的等价划分，$`S_i`$称为等价类。
 
-- S=$ S_1∪S_2∪S_3∪…∪S_n∪…$；
+- S=$`S_1∪S_2∪S_3∪…∪S_n∪…`$；
 
-- 如果$i≠j$，则$S_i∩S_j=Φ$；
+- 如果$`i≠j`$，则$`S_i∩S_j=Φ`$；
 
-- 对任意的i，$S_i$中的任意两个元素a、b，aRb恒成立；
+- 对任意的i，$`S_i`$中的任意两个元素a、b，aRb恒成立；
 
-- 对任意的i，j，$i≠j$，$S_i$中的任意元素a和$S_j$中的任意元素b，aRb恒不成立
+- 对任意的i，j，$`i≠j`$，$`S_i`$中的任意元素a和$`S_j`$中的任意元素b，aRb恒不成立
 
 ### 指数
 
@@ -86,7 +86,7 @@ S的满足如下要求的划分：$S_1$、$S_2$、$S_3$、…、$S_n$…称为S�
 
 ### 关系的合成
 
-设R1$\subseteq$A×B是A到B的关系、R2$\subseteq$B×C是B到C的关系，R1与R2的合成R1R2是A到C的关系：R1R2={(a，c)| $\exists$(a，b) ∈R1且(b，c) ∈R2}
+设R1$`\subseteq`$A×B是A到B的关系、R2$`\subseteq`$B×C是B到C的关系，R1与R2的合成R1R2是A到C的关系：R1R2={(a，c)| $`\exists`$(a，b) ∈R1且(b，c) ∈R2}
 
 ### 关系的闭包
 
@@ -94,21 +94,21 @@ S的满足如下要求的划分：$S_1$、$S_2$、$S_3$、…、$S_n$…称为S�
 
 - 正闭包
 
-    - $R\subseteq R^+$
+    - $`R\subseteq R^+`$
 
-    - 如果(a，b)，(b，c)∈$R^+$ 则(a，c)∈$R^+$。
+    - 如果(a，b)，(b，c)∈$`R^+`$ 则(a，c)∈$`R^+`$。
 
-    - 除以上两点外，$R^+$不再含有其他任何元素
+    - 除以上两点外，$`R^+`$不再含有其他任何元素
 
 - 传递闭包
 
     - 具有传递性的闭包
 
-    - $R^+$具有传递性
+    - $`R^+`$具有传递性
 
 - 克林闭包
 
-    - $R^0 \subseteq R^*,R\subseteq  R^*$
+    - $`R^0 \subseteq R^*,R\subseteq  R^*`$
 
     - 如果(a，b)，(b，c)∈R* 则(a，c)∈R*
 
@@ -128,7 +128,7 @@ S的满足如下要求的划分：$S_1$、$S_2$、$S_3$、…、$S_n$…称为S�
 
 - 极小性限定：指出一个对象是所定义集合中的元素的充要条件是它可以通过有限次的使用基础和归纳条款中所给的规定构造出来
 
-![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image.png)
+<a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image.png" width="507" alt="image.png"></a>
 
 #### 归纳证明
 
@@ -144,15 +144,15 @@ S的满足如下要求的划分：$S_1$、$S_2$、$S_3$、…、$S_n$…称为S�
 
 - 图表示：V中称为顶点v的元素用标记为v的小圈表示，E中的元素(v1，v2)用标记为v1，v2的顶点之间的连线表示。
 
-- 路：如果对于0≤i≤k-1，k≥1，均有($v_i$，$v_{i+1}$)∈E，则称$v_0$，$v_1$，…，$v_k$是G=(V，E)的一条长为k的路
+- 路：如果对于0≤i≤k-1，k≥1，均有($`v_i`$，$`v_{i+1}`$)∈E，则称$`v_0`$，$`v_1`$，…，$`v_k`$是G=(V，E)的一条长为k的路
 
-- 回路或圈：当路$v_0$，$v_1$，…，$v_k$中$v0$=$vk$时，$v_0$，$v_1$，…，$v_k$叫做一个回路或圈
+- 回路或圈：当路$`v_0`$，$`v_1`$，…，$`v_k`$中$`v0`$=$`vk`$时，$`v_0`$，$`v_1`$，…，$`v_k`$叫做一个回路或圈
 
 - 顶点的度数：对于任何一个图，图中所有顶点的度数之和为图中边的2倍
 
 - 连通图
 
-    - 如果对于$\forall$v，w∈V，v≠w，v与w之间至少有一条路存在，则称G=(V，E)是连通图
+    - 如果对于$`\forall`$v，w∈V，v≠w，v与w之间至少有一条路存在，则称G=(V，E)是连通图
 
     - 图G是连通的充要条件是G中存在一条包含图的所有顶点的路
 
@@ -160,9 +160,9 @@ S的满足如下要求的划分：$S_1$、$S_2$、$S_3$、…、$S_n$…称为S�
 
 - (v1，v2)∈E：顶点v1到顶点v2的有向边，或弧，v1称为前导，v2称为后继
 
-- 有向路：如果对于0≤i≤k-1，k≥1，均有($v_i$，$v_{i+1}$)∈E，则称$v_0$，$v_1$，…，$v_k$是G的一条长为k的有向路
+- 有向路：如果对于0≤i≤k-1，k≥1，均有($`v_i`$，$`v_{i+1}`$)∈E，则称$`v_0`$，$`v_1`$，…，$`v_k`$是G的一条长为k的有向路
 
-- 有向回路或有向圈：–对于0≤i≤k-1，k≥1，均有($v_i$，$v_{i+1}$)∈E， 且$v_0$=$v_k$，则称v0，v1，…，vk是G的一条长为k的有向路为一个有向回路。
+- 有向回路或有向圈：–对于0≤i≤k-1，k≥1，均有($`v_i`$，$`v_{i+1}`$)∈E， 且$`v_0`$=$`v_k`$，则称v0，v1，…，vk是G的一条长为k的有向路为一个有向回路。
 
 ## 语言
 
@@ -182,21 +182,23 @@ S的满足如下要求的划分：$S_1$、$S_2$、$S_3$、…、$S_n$…称为S�
 
     - 可辨认性（可区分性）
 
-![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%201.png)
+<a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%201.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%201.png" width="304" alt="image.png"></a>
 
 #### 字母表的乘积
 
-$\sum\limits_1\sum\limits_2=\{ ab|a\in \sum\limits_1,b\in\sum\limits_2\}$
+```math
+\sum\limits_1\sum\limits_2=\{ ab|a\in \sum\limits_1,b\in\sum\limits_2\}
+```
 
-![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%202.png)
+<a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%202.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%202.png" width="384" alt="image.png"></a>
 
 ### 句子
 
-$\sum$是一个字母表，$\forall x\in \sum^*$，x叫做$\sum$上的一个句子
+$`\sum`$是一个字母表，$`\forall x\in \sum^*`$，x叫做$`\sum`$上的一个句子
 
 - 别称：字、行、串
 
-- $|\{ε\}|=1$，$|\phi|=0$
+- $`|\{ε\}|=1`$，$`|\phi|=0`$
 
 #### 并置（连接）
 
@@ -208,115 +210,115 @@ $\sum$是一个字母表，$\forall x\in \sum^*$，x叫做$\sum$上的一个句�
 
 
 
-![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%203.png)
+<a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%203.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%203.png" width="368" alt="image.png"></a>
 
 
 
-![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%204.png)
+<a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%204.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%204.png" width="453" alt="image.png"></a>
 
 ### 语言
 
-$\forall L \subseteq \sum^*$，L称为字母表∑上的一个语言(language)，$\forall x∈L$，x叫做L的一个句子。
+$`\forall L \subseteq \sum^*`$，L称为字母表∑上的一个语言(language)，$`\forall x∈L`$，x叫做L的一个句子。
 
 #### 语言的乘积
 
-![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%205.png)
+<a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%205.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%205.png" width="361" alt="image.png"></a>
 
 # 文法
 
 - 文法的定义G=(V，T,  P,  S)
 
-- V：**变量**的非空有穷集，$\forall A\in V$，A叫做一个语法变量，简称变量，也可叫做非终极符号。V表示一个语法范畴
+- V：**变量**的非空有穷集，$`\forall A\in V`$，A叫做一个语法变量，简称变量，也可叫做非终极符号。V表示一个语法范畴
 
-- T：**终极符**的非空有穷集。$\forall a \in T$，a叫做终极符。$V\cap T=\phi$
+- T：**终极符**的非空有穷集。$`\forall a \in T`$，a叫做终极符。$`V\cap T=\phi`$
 
-- P：**产生式**的非空有穷集合。P中元素均具有形式$\alpha→\beta$，被称为产生式，读作$\alpha$定义为$\beta$。其中$\alpha \in(V\cup T)^+$，且$\alpha$中至少有V中一元素的一个出现。$\alpha \in(V\cup T)^*$，$\alpha$是产生式的左部，$\beta$是产生式的右部
+- P：**产生式**的非空有穷集合。P中元素均具有形式$`\alpha→\beta`$，被称为产生式，读作$`\alpha`$定义为$`\beta`$。其中$`\alpha \in(V\cup T)^+`$，且$`\alpha`$中至少有V中一元素的一个出现。$`\alpha \in(V\cup T)^*`$，$`\alpha`$是产生式的左部，$`\beta`$是产生式的右部
 
-- S: $S\in V$，文法G的开始符号
+- S: $`S\in V`$，文法G的开始符号
 
 ## 约定
 
 - 对一组由相同左部的产生式
 
-![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%206.png)
+<a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%206.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%206.png" width="489" alt="image.png"></a>
 
 - 使用符号
 
-![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%207.png)
+<a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%207.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%207.png" width="589" alt="image.png"></a>
 
 ## 推导
 
-![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%208.png)
+<a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%208.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%208.png" width="408" alt="image.png"></a>
 
 ## 归约
 
-![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%209.png)
+<a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%209.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%209.png" width="514" alt="image.png"></a>
 
 
 
 
 
-![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2010.png)
+<a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2010.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2010.png" width="383" alt="image.png"></a>
 
 
 
-![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2011.png)
+<a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2011.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2011.png" width="620" alt="image.png"></a>
 
 ## 文法的乔姆斯基体系
 
-- 0型文法（短语结构文法PSG）: $\alpha→\beta$，$\alpha ≠ \beta$
+- 0型文法（短语结构文法PSG）: $`\alpha→\beta`$，$`\alpha ≠ \beta`$
 
-- 1型文法（上下文有关文法CSG）：$\alpha→\beta$，$\alpha ≠ \beta$， $|\alpha| \leq |\beta|$（左部至少有一个非终极符，右部长度大于等于左部，举例：$a A→bBC$）
+- 1型文法（上下文有关文法CSG）：$`\alpha→\beta`$，$`\alpha ≠ \beta`$， $`|\alpha| \leq |\beta|`$（左部至少有一个非终极符，右部长度大于等于左部，举例：$`a A→bBC`$）
 
-- 2型文法（上下文无关文法CFG）: $\alpha→\beta$，$\alpha ≠ \beta$， $|\alpha| \leq |\beta|$，$\alpha \in V$（左部仅有一个非终极符，右部除了长度要大于左边外，没有限制，可以是多个终极符或非终极符，以及他们的组合，举例：$A→BC$）
+- 2型文法（上下文无关文法CFG）: $`\alpha→\beta`$，$`\alpha ≠ \beta`$， $`|\alpha| \leq |\beta|`$，$`\alpha \in V`$（左部仅有一个非终极符，右部除了长度要大于左边外，没有限制，可以是多个终极符或非终极符，以及他们的组合，举例：$`A→BC`$）
 
-- 3型文法（**正则文法RG**）：$\alpha→\beta$，$\alpha ≠ \beta$， $|\alpha| \leq |\beta|$，$\alpha \in V$
+- 3型文法（**正则文法RG**）：$`\alpha→\beta`$，$`\alpha ≠ \beta`$， $`|\alpha| \leq |\beta|`$，$`\alpha \in V`$
 
-    $A→w$，$A→wB$，$A、B\in V$， $w\in T^+$（右线性情况，左线性也符合）
+    $`A→w`$，$`A→wB`$，$`A、B\in V`$， $`w\in T^+`$（右线性情况，左线性也符合）
 
 ### 线性文法
 
-设G=(V，T，P，S)，如果对于$\forall α→β\in P$，$α→β$均具有如下形式：
+设G=(V，T，P，S)，如果对于$`\forall α→β\in P`$，$`α→β`$均具有如下形式：
 
-$A→w$，$A→wBx$
+$`A→w`$，$`A→wBx`$
 
-其中$A,B\in V$，$w,x\in T^*$
+其中$`A,B\in V`$，$`w,x\in T^*`$
 
 #### 右线性文法
 
-设G=(V，T，P，S)，如果对于$\forall α→β\in P$，$α→β$均具有如下形式：
+设G=(V，T，P，S)，如果对于$`\forall α→β\in P`$，$`α→β`$均具有如下形式：
 
-$A→w$，$A→wB$
+$`A→w`$，$`A→wB`$
 
-其中$A,B\in V$，$w,x\in T^*$
+其中$`A,B\in V`$，$`w,x\in T^*`$
 
 #### 左线性文法
 
-设G=(V，T，P，S)，如果对于$\forall α→β\in P$，$α→β$均具有如下形式：
+设G=(V，T，P，S)，如果对于$`\forall α→β\in P`$，$`α→β`$均具有如下形式：
 
-$A→w$，$A→Bw$
+$`A→w`$，$`A→Bw`$
 
-其中$A,B\in V$，$w,x\in T^*$
+其中$`A,B\in V`$，$`w,x\in T^*`$
 
 # 有穷状态自动机
 
-有穷状态自动机（FA）$M=(Q，∑，δ，q_0，F)$
+有穷状态自动机（FA）$`M=(Q，∑，δ，q_0，F)`$
 
-- Q：**状态**的非空有穷集合，$\forall q \in Q$，q称为M的一个状态
+- Q：**状态**的非空有穷集合，$`\forall q \in Q`$，q称为M的一个状态
 
 - ∑：输入**字母表**，输入字符串都是∑上的字符串
 
 - δ：**状态转移**函数，δ(q，a)=p表示：M在状态q读入字符a，将状态变成p
 
-- $q_0$：$q_0\in Q$，是M的**开始状态**，也可叫做初始状态或启动状态
+- $`q_0`$：$`q_0\in Q`$，是M的**开始状态**，也可叫做初始状态或启动状态
 
-- F：$F\subseteq  Q$，是M的**终止状态**集合。$\forall q \in F$，q称为M的终止状态，又称为接受状态
+- F：$`F\subseteq  Q`$，是M的**终止状态**集合。$`\forall q \in F`$，q称为M的终止状态，又称为接受状态
 
 ## 确定的有穷状态自动机（DFA）
 
 对于任意的q∈Q， a∈∑，δ(q，a)均有确定的值，将这种FA称为确定的有穷状态自动机（DFA）
 
-两个自动机等价的条件：$L(M_1)=L(M_2)$
+两个自动机等价的条件：$`L(M_1)=L(M_2)`$
 
 ## 不确定的有穷状态自动机（NFA）
 
@@ -348,11 +350,11 @@ $A→w$，$A→Bw$
 
 2. ε是∑上的RE，它表示语言{ε}
 
-3. 对于$\forall$a∈∑，a是∑上的RE，它表示语言{a}
+3. 对于$`\forall`$a∈∑，a是∑上的RE，它表示语言{a}
 
-4. (r+s)表示的语言为$R\cup S$
+4. (r+s)表示的语言为$`R\cup S`$
 
-    (rs)表示的语言为$RS$
+    (rs)表示的语言为$`RS`$
 
     (r*)表示的语言为R*
 
@@ -378,7 +380,7 @@ $A→w$，$A→Bw$
 
 ## 泵引理
 
-![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2012.png)
+<a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2012.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2012.png" width="463" alt="image.png"></a>
 
 # 上下文无关语言
 
@@ -410,11 +412,11 @@ CFG G=(V，T，P，S)，如果存在w∈L(G)，w至少有两棵不同的派生�
 
 
 
-![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2013.png)
+<a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2013.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2013.png" width="620" alt="image.png"></a>
 
 
 
-![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2014.png)
+<a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2014.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2014.png" width="620" alt="image.png"></a>
 
 ## 上下文无关文法的化简
 

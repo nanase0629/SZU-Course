@@ -80,7 +80,7 @@
 
 - 前趋图：不允许循环出现
 
-![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image.png)
+<a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image.png" width="620" alt="image.png"></a>
 
 - 程序的顺序执行
 
@@ -106,7 +106,7 @@
 
     - 进程控制块PCB：一种数据结构，用于标识进程的存在，记录进程执行过程各个时刻的状态特征
 
-![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%201.png)
+<a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%201.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%201.png" width="620" alt="image.png"></a>
 
 ## 进程的分类
 
@@ -152,7 +152,7 @@
 
 - **阻塞状态**：发生某种事件暂时无法进行，放弃CPU；处于暂停状态，如请求I/O；请求缓冲空间，处于阻塞队列
 
-![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%202.png)
+<a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%202.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%202.png" width="376" alt="image.png"></a>
 
 
 
@@ -192,7 +192,7 @@
 
 
 
-![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%203.png)
+<a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%203.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%203.png" width="405" alt="image.png"></a>
 
 
 
@@ -234,7 +234,7 @@
 
 进程标识符：唯一地标识一个进程
 
-    内部标识符、外部标识符
+内部标识符、外部标识符
 
 处理机状态：处理机内各种寄存器的内容
 
@@ -244,7 +244,7 @@
 
 
 
-![b3176d99bdc06f8e96ed76ef57b25650.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/b3176d99bdc06f8e96ed76ef57b25650.png)
+<a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/b3176d99bdc06f8e96ed76ef57b25650.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/b3176d99bdc06f8e96ed76ef57b25650.png" width="356" alt="b3176d99bdc06f8e96ed76ef57b25650.png"></a>
 
 ### PCB的三种组织方式
 
@@ -256,13 +256,13 @@
 
     具有**相同状态进程**的PCB分别通过PCB中的链接字链接成一个队列
 
-    ![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%204.png)
+    <a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%204.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%204.png" width="620" alt="image.png"></a>
 
 1. 索引方式
 
     改进版的线性方式，分类之后变成很多子表，据进程状态找到对应的子表
 
-    ![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%205.png)
+    <a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%205.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%205.png" width="620" alt="image.png"></a>
 
 ## 进程同步
 
@@ -314,7 +314,7 @@
 
     - full=0，若消费者进程先启动，则进入阻塞状态等待生产者
 
-![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%206.png)
+<a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%206.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%206.png" width="524" alt="image.png"></a>
 
 - 互斥（公用）信号量：在单个程序中必须成对地出现
 
@@ -328,15 +328,15 @@
 
 - 例题1
 
-    ![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%207.png)
+    <a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%207.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%207.png" width="620" alt="image.png"></a>
 
     规则1：
 
-    ![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%208.png)
+    <a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%208.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%208.png" width="620" alt="image.png"></a>
 
     规则2：
 
-    ![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%209.png)
+    <a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%209.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%209.png" width="595" alt="image.png"></a>
 
 ## 进程通信
 
@@ -352,7 +352,7 @@
 
 - 消息缓冲队列通信
 
-    ![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2010.png)
+    <a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2010.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2010.png" width="620" alt="image.png"></a>
 
 # 处理机调度
 
@@ -396,15 +396,15 @@
 
 - 仅有进程调度的调度队列模型：CPU调度先到先得
 
-![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2011.png)
+<a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2011.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2011.png" width="620" alt="image.png"></a>
 
 - 具有高级和低级调度的调度队列模型
 
-![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2012.png)
+<a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2012.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2012.png" width="620" alt="image.png"></a>
 
 - 同时具有三级调度的调度队列模型
 
-![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2013.png)
+<a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2013.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2013.png" width="620" alt="image.png"></a>
 
 #### 调度准则
 
@@ -412,13 +412,17 @@
 
     - 公式为平均周转时间
 
-$T=\frac{1}{n}[\sum\limits_{i=1}^n T_{i}]$
+```math
+T=\frac{1}{n}[\sum\limits_{i=1}^n T_{i}]
+```
 
 - 带权周转时间：周转时间与服务时间的比例
 
     - 公式为平均带权周转时间
 
-$T=\frac{1}{n}[\sum\limits_{i=1}^n \frac{T_{i}}{T_{Si}}]$
+```math
+T=\frac{1}{n}[\sum\limits_{i=1}^n \frac{T_{i}}{T_{Si}}]
+```
 
 ## 调度算法（非实时）
 
@@ -448,7 +452,7 @@ $T=\frac{1}{n}[\sum\limits_{i=1}^n \frac{T_{i}}{T_{Si}}]$
 
 - 缺点：不利于短时间作业/进程（短的在长后面，周转时间很长）
 
-![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2014.png)
+<a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2014.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2014.png" width="620" alt="image.png"></a>
 
 ### 短作业（进程）优先调度算法SJF (Shortest Job First)
 
@@ -460,7 +464,7 @@ $T=\frac{1}{n}[\sum\limits_{i=1}^n \frac{T_{i}}{T_{Si}}]$
 
 - 缺点：导致长作业或进程长时间不被调度，不能保证实时性，执行时间一般**基于用户估算**（也就是说作业的长短是用户评估告诉系统的），准确性不足
 
-![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2015.png)
+<a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2015.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2015.png" width="620" alt="image.png"></a>
 
 ### 高优先权优先调度算法HRRN  (Highest Response Ratio Next)
 
@@ -482,11 +486,11 @@ $T=\frac{1}{n}[\sum\limits_{i=1}^n \frac{T_{i}}{T_{Si}}]$
 
 #### 高响应比优先调度算法（动态优先）
 
-![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2016.png)
+<a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2016.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2016.png" width="494" alt="image.png"></a>
 
 - 例题
 
-    ![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2017.png)
+    <a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2017.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2017.png" width="620" alt="image.png"></a>
 
 - 优点：
 
@@ -512,7 +516,7 @@ $T=\frac{1}{n}[\sum\limits_{i=1}^n \frac{T_{i}}{T_{Si}}]$
 
 - 例题
 
-    ![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2018.png)
+    <a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2018.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2018.png" width="620" alt="image.png"></a>
 
 - 注意：
 
@@ -548,11 +552,15 @@ $T=\frac{1}{n}[\sum\limits_{i=1}^n \frac{T_{i}}{T_{Si}}]$
 
     - 系统中有m个周期性的硬实时任务，它们的处理时间可表示为Ci，周期时间表示为Pi，则在单处理机情况下，必须满足下面的限制条件（注意要累加，记忆：当m=1，一个任务时，如果处理一次的C大于每次处理的时间间隔P，说明任务处理不完）
 
-    $\sum\limits_{i=1}^m \frac{C_i}{P_i}\leq1$
+    ```math
+    \sum\limits_{i=1}^m \frac{C_i}{P_i}\leq1
+    ```
 
     - 采用多处理机（数量为N）,限制改为如下：
 
-    $\sum\limits_{i=1}^m \frac{C_i}{P_i}\leq N$
+    ```math
+    \sum\limits_{i=1}^m \frac{C_i}{P_i}\leq N
+    ```
 
 - 采用抢占式调度机制
 
@@ -572,7 +580,7 @@ $T=\frac{1}{n}[\sum\limits_{i=1}^n \frac{T_{i}}{T_{Si}}]$
 
 - 抢占式调度：基于时钟中断的抢占（毫秒）、立即抢占（微秒）
 
-![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2019.png)
+<a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2019.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2019.png" width="620" alt="image.png"></a>
 
 #### 最早截止时间优先EDF（Earliest Deadline First）
 
@@ -582,7 +590,7 @@ $T=\frac{1}{n}[\sum\limits_{i=1}^n \frac{T_{i}}{T_{Si}}]$
 
 - 举例来说：假如事件A到达时间为5，服务时间为3，完成截止时间为10，那A开始截止时间是7
 
-![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2020.png)
+<a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2020.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2020.png" width="620" alt="image.png"></a>
 
 #### 最低松弛度优先LLF（Least Laxity First）
 
@@ -592,7 +600,9 @@ $T=\frac{1}{n}[\sum\limits_{i=1}^n \frac{T_{i}}{T_{Si}}]$
 
 - 临界状态发生抢占
 
-    $松弛度=完成截止时间-处理时间-当前时间$
+    ```math
+    松弛度=完成截止时间-处理时间-当前时间
+    ```
 
     - 注意：处理时间指**剩余需要CPU时间**（被抢占后再次调度的时候重新计算用到），初始化等于运行时间
 
@@ -604,7 +614,7 @@ $T=\frac{1}{n}[\sum\limits_{i=1}^n \frac{T_{i}}{T_{Si}}]$
 
     - 松弛度为0发生抢占
 
-    ![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2021.png)
+    <a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2021.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2021.png" width="615" alt="image.png"></a>
 
 # 死锁
 
@@ -636,9 +646,9 @@ $T=\frac{1}{n}[\sum\limits_{i=1}^n \frac{T_{i}}{T_{Si}}]$
 
 ## 系统安全状态
 
-       系统能按某种进程顺序<P1, P2, …，Pn>，来为每个进程Pi分配其所需资源，直至满足每个进程对资源的最大需求，使每个进程都可顺利地完成，称<P1, P2, …, Pn>序列为安全序列。
+   系统能按某种进程顺序<P1, P2, …，Pn>，来为每个进程Pi分配其所需资源，直至满足每个进程对资源的最大需求，使每个进程都可顺利地完成，称<P1, P2, …, Pn>序列为安全序列。
 
-       如果系统无法找到这样一个安全序列，则称系统处于不安全状态。
+   如果系统无法找到这样一个安全序列，则称系统处于不安全状态。
 
 数据结构定义
 
@@ -676,23 +686,23 @@ $T=\frac{1}{n}[\sum\limits_{i=1}^n \frac{T_{i}}{T_{Si}}]$
 
 
 
-![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2022.png)
+<a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2022.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2022.png" width="620" alt="image.png"></a>
 
 
 
-![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2023.png)
+<a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2023.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2023.png" width="620" alt="image.png"></a>
 
 - 反例
 
     初始系统资源为2 1 0，可以看到所有进程Need都比当前Work多，没办法完成
 
-    ![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2024.png)
+    <a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2024.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2024.png" width="574" alt="image.png"></a>
 
 - 例题
 
     这道题主要看第二问，P1请求资源，那么分析的是假如已经给了资源的情况，具体来说此时表格变成：P1 Allocation(2,3,1,0) Need(0,5,4,0), Available(0,1,1,2)。可以看到会实际分配给P1，需要注意Max不会变化，因此Need会减少
 
-    ![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2025.png)
+    <a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2025.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2025.png" width="620" alt="image.png"></a>
 
 - 银行家算法缺点
 
@@ -728,7 +738,7 @@ $T=\frac{1}{n}[\sum\limits_{i=1}^n \frac{T_{i}}{T_{Si}}]$
 
 - 三种装入的区别主要是对指令地址的更改
 
-![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2026.png)
+<a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2026.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2026.png" width="620" alt="image.png"></a>
 
 ### 绝对装入
 
@@ -756,7 +766,7 @@ $T=\frac{1}{n}[\sum\limits_{i=1}^n \frac{T_{i}}{T_{Si}}]$
 
 - 在装入内存前已经链接成一个整体
 
-![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2027.png)
+<a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2027.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2027.png" width="559" alt="image.png"></a>
 
 ### 装入时动态链接
 
@@ -798,7 +808,7 @@ $T=\frac{1}{n}[\sum\limits_{i=1}^n \frac{T_{i}}{T_{Si}}]$
 
 - 分区大小不等的划分方法，根据实际任务大小分配
 
-![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2028.png)
+<a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2028.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2028.png" width="620" alt="image.png"></a>
 
 ### 动态分区分配
 
@@ -855,7 +865,7 @@ $T=\frac{1}{n}[\sum\limits_{i=1}^n \frac{T_{i}}{T_{Si}}]$
 
 ### 地址变换机构
 
-![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2029.png)
+<a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2029.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2029.png" width="551" alt="image.png"></a>
 
 地址变换的缺点
 
@@ -867,23 +877,23 @@ $T=\frac{1}{n}[\sum\limits_{i=1}^n \frac{T_{i}}{T_{Si}}]$
 
 ### 带快表的地址变换机构
 
-![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2030.png)
+<a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2030.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2030.png" width="620" alt="image.png"></a>
 
 ## 多级页表
 
-![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2031.png)
+<a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2031.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2031.png" width="603" alt="image.png"></a>
 
 - 例题
 
-    ![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2032.png)
+    <a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2032.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2032.png" width="620" alt="image.png"></a>
 
 
 
 # 分段存储管理
 
-![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2033.png)
+<a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2033.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2033.png" width="620" alt="image.png"></a>
 
-![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2034.png)
+<a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2034.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2034.png" width="593" alt="image.png"></a>
 
 分页与分段的区别
 
@@ -901,21 +911,21 @@ $T=\frac{1}{n}[\sum\limits_{i=1}^n \frac{T_{i}}{T_{Si}}]$
 
 ## 段页式管理
 
-![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2035.png)
+<a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2035.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2035.png" width="620" alt="image.png"></a>
 
 ### 段页式地址变换
 
-![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2036.png)
+<a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2036.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2036.png" width="620" alt="image.png"></a>
 
 - 例题
 
-    ![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2037.png)
+    <a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2037.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2037.png" width="573" alt="image.png"></a>
 
 # 虚拟存储器
 
 虚拟存储器的实现：分页请求系统、请求分段系统
 
-![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2038.png)
+<a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2038.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2038.png" width="610" alt="image.png"></a>
 
 **虚拟存储器的特征**
 
@@ -941,7 +951,7 @@ $T=\frac{1}{n}[\sum\limits_{i=1}^n \frac{T_{i}}{T_{Si}}]$
 
 - 外存地址：本页在外存中的物理位置，一般是物理块号
 
-![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2039.png)
+<a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2039.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2039.png" width="620" alt="image.png"></a>
 
 ### 缺页中断机构
 
@@ -965,7 +975,7 @@ $T=\frac{1}{n}[\sum\limits_{i=1}^n \frac{T_{i}}{T_{Si}}]$
 
 ### 地址变换过程
 
-![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2040.png)
+<a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2040.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2040.png" width="469" alt="image.png"></a>
 
 ## 内存分配策略
 
@@ -1005,7 +1015,7 @@ $T=\frac{1}{n}[\sum\limits_{i=1}^n \frac{T_{i}}{T_{Si}}]$
 
 - **按比例分配**：根据进程大小按比例分配物理块（简单加权平均）
 
-![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2041.png)
+<a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2041.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2041.png" width="587" alt="image.png"></a>
 
 - **按优先权分配**：对重要的、紧迫的作业分配较多的空间
 
@@ -1045,7 +1055,7 @@ $T=\frac{1}{n}[\sum\limits_{i=1}^n \frac{T_{i}}{T_{Si}}]$
 
 保证最低的缺页率，但是**不可实现**，相当于在预测后续所需的页面，最大限度保留会用的页
 
-![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2042.png)
+<a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2042.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2042.png" width="620" alt="image.png"></a>
 
 #### 先进先出置换算法FIFO
 
@@ -1055,7 +1065,7 @@ $T=\frac{1}{n}[\sum\limits_{i=1}^n \frac{T_{i}}{T_{Si}}]$
 
 - 缺点：性能不佳
 
-![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2043.png)
+<a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2043.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2043.png" width="620" alt="image.png"></a>
 
 #### 最近最久未使用置换算法（LRU）
 
@@ -1065,7 +1075,7 @@ $T=\frac{1}{n}[\sum\limits_{i=1}^n \frac{T_{i}}{T_{Si}}]$
 
 - 缺点：需要较多硬件支持
 
-![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2044.png)
+<a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2044.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2044.png" width="620" alt="image.png"></a>
 
 实现：硬件实现：移位寄存器、堆栈
 
@@ -1079,7 +1089,7 @@ $T=\frac{1}{n}[\sum\limits_{i=1}^n \frac{T_{i}}{T_{Si}}]$
 
     - R值最小的页面是被置换页面
 
-![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2045.png)
+<a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2045.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2045.png" width="620" alt="image.png"></a>
 
 - 堆栈
 
@@ -1089,7 +1099,7 @@ $T=\frac{1}{n}[\sum\limits_{i=1}^n \frac{T_{i}}{T_{Si}}]$
 
     - 栈底保留的是最久未被访问的页，即置换目标
 
-![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2046.png)
+<a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2046.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2046.png" width="608" alt="image.png"></a>
 
 #### 简单的clock置换算法
 
@@ -1097,7 +1107,7 @@ $T=\frac{1}{n}[\sum\limits_{i=1}^n \frac{T_{i}}{T_{Si}}]$
 
 - 通过指针现连，添加访问位（1为访问，0为未访问）
 
-![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2047.png)
+<a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2047.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2047.png" width="620" alt="image.png"></a>
 
 - **循环检查**：当所有页面的访问位都为 1 时，算法需要遍历整个链表，将所有访问位清 0，才能找到合适的置换页面。
 
@@ -1105,7 +1115,7 @@ $T=\frac{1}{n}[\sum\limits_{i=1}^n \frac{T_{i}}{T_{Si}}]$
 
 - **指针移动**：每次检查或置换后，指针都会移动到下一个位置，确保公平性。
 
-![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2048.png)
+<a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2048.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2048.png" width="620" alt="image.png"></a>
 
 #### 改进的clock置换算法
 
@@ -1129,7 +1139,7 @@ $T=\frac{1}{n}[\sum\limits_{i=1}^n \frac{T_{i}}{T_{Si}}]$
 
 4. 如果仍失败，再重复第二步，此时就一定能找到被淘汰的页
 
-![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2049.png)
+<a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2049.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2049.png" width="620" alt="image.png"></a>
 
 注意：**置换**完指针下移（非置换：例如未满放入、遍历存在的页面都不用动），下次遍历从指针所在行开始；对于置换写入的修改位是否为1由题目信息决定
 
@@ -1153,7 +1163,7 @@ $T=\frac{1}{n}[\sum\limits_{i=1}^n \frac{T_{i}}{T_{Si}}]$
 
 ### 段表机制
 
-![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2050.png)
+<a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2050.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2050.png" width="620" alt="image.png"></a>
 
 - 段名、段长、基址：原有
 
@@ -1177,7 +1187,7 @@ $T=\frac{1}{n}[\sum\limits_{i=1}^n \frac{T_{i}}{T_{Si}}]$
 
 - 整个数据只会在一个段内
 
-![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2051.png)
+<a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2051.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2051.png" width="601" alt="image.png"></a>
 
 
 
@@ -1245,7 +1255,7 @@ I/O设备种类：低速、中速、高速设备
 
 ### I/O通道的瓶颈
 
-![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2052.png)
+<a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2052.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2052.png" width="564" alt="image.png"></a>
 
 - 通道带宽：如果同时有大量数据输入，通道连接多个控制器，控制器连接多台设备，通道的带宽会成为瓶颈
 
@@ -1253,13 +1263,13 @@ I/O设备种类：低速、中速、高速设备
 
 #### 多路I/O系统
 
-![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2053.png)
+<a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2053.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2053.png" width="584" alt="image.png"></a>
 
 相当于共享，哪个通道、控制器空就用哪个
 
 #### 总线系统
 
-![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2054.png)
+<a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2054.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2054.png" width="620" alt="image.png"></a>
 
 现代总线设计：存储总线（北桥）+ I/O总线（南桥）
 
@@ -1279,7 +1289,7 @@ I/O设备种类：低速、中速、高速设备
 
 可以结合b图，可以看代处理C和输入T是并行的，这就是缓冲区的作用
 
-![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2055.png)
+<a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2055.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2055.png" width="565" alt="image.png"></a>
 
 ### 双缓冲
 
@@ -1289,7 +1299,7 @@ I/O设备种类：低速、中速、高速设备
 
 - C+M>T：磁盘速度快，磁盘等待，主机连续运行
 
-![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2056.png)
+<a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2056.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2056.png" width="620" alt="image.png"></a>
 
 ### 循环缓冲
 
@@ -1309,7 +1319,7 @@ I/O设备种类：低速、中速、高速设备
 
     - Nextg赶上Nexti
 
-![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2057.png)
+<a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2057.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2057.png" width="386" alt="image.png"></a>
 
 - 优点：空闲分区在内存中分布均匀，查找时间短
 
@@ -1325,7 +1335,7 @@ I/O设备种类：低速、中速、高速设备
 
 个人理解：两个环，一个是输入缓冲区环，一个是输出缓冲区环
 
-![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2058.png)
+<a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2058.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2058.png" width="620" alt="image.png"></a>
 
 #### **类比生活场景：快递驿站处理 “带水印的文件打印”**
 
@@ -1347,11 +1357,11 @@ I/O设备种类：低速、中速、高速设备
 
 ### DCT
 
-![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2059.png)
+<a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2059.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2059.png" width="620" alt="image.png"></a>
 
 ### SPOOLing
 
-![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2060.png)
+<a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2060.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2060.png" width="460" alt="image.png"></a>
 
 SPOOLing系统特点
 
@@ -1375,7 +1385,7 @@ SPOOLing系统特点
 
 - 扇区Sector：磁道上的分区号
 
-![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2061.png)
+<a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2061.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2061.png" width="620" alt="image.png"></a>
 
 磁盘类型
 
@@ -1385,9 +1395,9 @@ SPOOLing系统特点
 
 磁盘访问时间
 
-![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2062.png)
+<a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2062.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2062.png" width="569" alt="image.png"></a>
 
-![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2063.png)
+<a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2063.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2063.png" width="462" alt="image.png"></a>
 
 ## 磁盘调度算法
 
@@ -1401,7 +1411,7 @@ SPOOLing系统特点
 
 - 缺点：平均寻道距离较大
 
-![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2064.png)
+<a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2064.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2064.png" width="360" alt="image.png"></a>
 
 ### 最短寻道时间优先SSTF（Shortest Seek Time First）
 
@@ -1415,7 +1425,7 @@ SPOOLing系统特点
 
     - “磁臂粘着”现象，即磁头可能长期停留在同一磁道
 
-![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2065.png)
+<a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2065.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2065.png" width="344" alt="image.png"></a>
 
 ### 扫描算法SCAN
 
@@ -1429,7 +1439,7 @@ SPOOLing系统特点
 
 - 缺点： “磁臂粘着”现象仍未解决；与当前磁道距离近但磁头移动反方向的磁道等待时间长
 
-![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2066.png)
+<a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2066.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2066.png" width="312" alt="image.png"></a>
 
 ### 循环扫描算法CSCAN
 
@@ -1439,7 +1449,7 @@ SPOOLing系统特点
 
 - 缺点： “磁臂粘着”现象仍未解决
 
-![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2067.png)
+<a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2067.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2067.png" width="314" alt="image.png"></a>
 
 ### N-Step-Scan算法
 
@@ -1455,7 +1465,7 @@ N-Step-SCAN算法的简化版：只划分两个子序列，一个当前序列，
 
 在文件系统中，数据分为数据项、记录、文件三级
 
-![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2068.png)
+<a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2068.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2068.png" width="509" alt="image.png"></a>
 
 举例：
 
@@ -1481,7 +1491,7 @@ N-Step-SCAN算法的简化版：只划分两个子序列，一个当前序列，
 
     - 增加新记录或删除旧记录非常麻烦
 
-![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2069.png)
+<a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2069.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2069.png" width="620" alt="image.png"></a>
 
 ### 索引文件
 
@@ -1495,7 +1505,7 @@ N-Step-SCAN算法的简化版：只划分两个子序列，一个当前序列，
 
 - 缺点：索引表需要额外存储
 
-![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2070.png)
+<a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2070.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2070.png" width="620" alt="image.png"></a>
 
 ### 索引顺序文件
 
@@ -1505,29 +1515,29 @@ N-Step-SCAN算法的简化版：只划分两个子序列，一个当前序列，
 
 - 索引表按记录键排序，是一个定长记录文件
 
-![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2071.png)
+<a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2071.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2071.png" width="620" alt="image.png"></a>
 
-![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2072.png)
+<a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2072.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2072.png" width="498" alt="image.png"></a>
 
 ## 外存分配方式（组织方式）
 
 ### 连续分配
 
-![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2073.png)
+<a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2073.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2073.png" width="620" alt="image.png"></a>
 
 ### 链接分配
 
 #### 隐式链接
 
-![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2074.png)
+<a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2074.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2074.png" width="620" alt="image.png"></a>
 
 #### 显式链接
 
-![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2075.png)
+<a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2075.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2075.png" width="620" alt="image.png"></a>
 
 ### 索引分配
 
-![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2076.png)
+<a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2076.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2076.png" width="620" alt="image.png"></a>
 
 # 目录管理
 
@@ -1539,19 +1549,19 @@ N-Step-SCAN算法的简化版：只划分两个子序列，一个当前序列，
 
 - 缺点：查找速度慢、不允许重名、不便于实现文件共享
 
-![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2077.png)
+<a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2077.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2077.png" width="620" alt="image.png"></a>
 
 ## 两级目录
 
 按用户划分
 
-![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2078.png)
+<a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2078.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2078.png" width="620" alt="image.png"></a>
 
 ## 多级目录
 
 构造目录树
 
-![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2079.png)
+<a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2079.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2079.png" width="620" alt="image.png"></a>
 
 # 文件存储空间的管理
 
@@ -1561,7 +1571,7 @@ N-Step-SCAN算法的简化版：只划分两个子序列，一个当前序列，
 
 对外存上所有空闲分区建立一张空闲索引表
 
-![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2080.png)
+<a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2080.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2080.png" width="423" alt="image.png"></a>
 
 空间分配
 
@@ -1595,11 +1605,11 @@ N-Step-SCAN算法的简化版：只划分两个子序列，一个当前序列，
 
 利用二进制的一位表示磁盘中一个盘块的使用情况，0表示空闲盘块，1表示已分配盘块
 
-![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2081.png)
+<a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2081.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2081.png" width="620" alt="image.png"></a>
 
 ## 成组链接法（重点）
 
-![image.png](%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2082.png)
+<a href="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2082.png"><img src="%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E9%99%84%E4%BB%B6/image%2082.png" width="620" alt="image.png"></a>
 
 
 
